@@ -1,0 +1,2166 @@
+/* ════════════════════════════════════════
+   FONT FAMILY UTILITIES
+   Applied via Tailwind-style class names.
+   ════════════════════════════════════════ */
+.font-playfair {
+  font-family: "Playfair Display", serif;
+}
+.font-poppins {
+  font-family: "Poppins", sans-serif;
+}
+.font-caveat {
+  font-family: "Caveat", cursive;
+}
+
+/* ════════════════════════════════════════
+   BODY BASE STYLES
+   Dark background + repeating botanical
+   SVG patterns (roses, vines, diamonds).
+   ════════════════════════════════════════ */
+body {
+  background-color: #0e0608;
+  background-image:
+    radial-gradient(
+      ellipse 90% 70% at 50% 50%,
+      transparent 30%,
+      rgba(5, 1, 2, 0.72) 100%
+    ),
+    radial-gradient(
+      ellipse 55% 45% at 50% 45%,
+      rgba(100, 40, 10, 0.18) 0,
+      transparent 65%
+    ),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280' viewBox='0 0 280 280'%3E%3Cdefs%3E%3CradialGradient id='petGrad' cx='50%25' cy='50%25' r='50%25'%3E%3Cstop offset='025' stop-color='%23c8983a' stop-opacity='.22'/%3E%3Cstop offset='100%25' stop-color='%23c8983a' stop-opacity='0'/%3E%3C/radialGradient%3E%3Cfilter id='blur1'%3E%3CfeGaussianBlur stdDeviation='.4'/%3E%3C/filter%3E%3C/defs%3E%3Cg fill='none' stroke='%23c8983a' stroke-opacity='.13' filter='url(%23blur1)'%3E%3C!-- ─── CENTRE ROSE ─────────────────── --%3E%3Cellipse cx='140' cy='140' rx='28' ry='28' stroke-width='.8'/%3E%3Cellipse cx='140' cy='140' rx='20' ry='20' stroke-width='.6'/%3E%3Cellipse cx='140' cy='140' rx='11' ry='11' stroke-width='.5'/%3E%3C!-- centre petals --%3E%3Cpath d='M140,112 C130,118 126,128 130,136 C134,144 146,144 150,136 C154,128 150,118 140,112Z' stroke-width='.7'/%3E%3Cpath d='M140,168 C130,162 126,152 130,144 C134,136 146,136 150,144 C154,152 150,162 140,168Z' stroke-width='.7'/%3E%3Cpath d='M112,140 C118,130 128,126 136,130 C144,134 144,146 136,150 C128,154 118,150 112,140Z' stroke-width='.7'/%3E%3Cpath d='M168,140 C162,130 152,126 144,130 C136,134 136,146 144,150 C152,154 162,150 168,140Z' stroke-width='.7'/%3E%3C!-- diagonal petals --%3E%3Cpath d='M120,120 C116,110 122,100 130,100 C138,100 142,110 138,118 C134,126 124,126 120,120Z' stroke-width='.7'/%3E%3Cpath d='M160,120 C164,110 158,100 150,100 C142,100 138,110 142,118 C146,126 156,126 160,120Z' stroke-width='.7'/%3E%3Cpath d='M120,160 C116,170 122,180 130,180 C138,180 142,170 138,162 C134,154 124,154 120,160Z' stroke-width='.7'/%3E%3Cpath d='M160,160 C164,170 158,180 150,180 C142,180 138,170 142,162 C146,154 156,154 160,160Z' stroke-width='.7'/%3E%3C!-- ─── FOUR CORNER BUDS ───────────── --%3E%3C!-- top-left bud --%3E%3Cellipse cx='35' cy='35' rx='14' ry='14' stroke-width='.6'/%3E%3Cellipse cx='35' cy='35' rx='8' ry='8' stroke-width='.5'/%3E%3Cpath d='M35,21 C29,24 27,30 29,34 C31,38 39,38 41,34 C43,30 41,24 35,21Z' stroke-width='.6'/%3E%3Cpath d='M35,49 C29,46 27,40 29,36 C31,32 39,32 41,36 C43,40 41,46 35,49Z' stroke-width='.6'/%3E%3Cpath d='M21,35 C24,29 30,27 34,29 C38,31 38,39 34,41 C30,43 24,41 21,35Z' stroke-width='.6'/%3E%3Cpath d='M49,35 C46,29 40,27 36,29 C32,31 32,39 36,41 C40,43 46,41 49,35Z' stroke-width='.6'/%3E%3C!-- top-right bud --%3E%3Cellipse cx='245' cy='35' rx='14' ry='14' stroke-width='.6'/%3E%3Cellipse cx='245' cy='35' rx='8' ry='8' stroke-width='.5'/%3E%3Cpath d='M245,21 C239,24 237,30 239,34 C241,38 249,38 251,34 C253,30 251,24 245,21Z' stroke-width='.6'/%3E%3Cpath d='M245,49 C239,46 237,40 239,36 C241,32 249,32 251,36 C253,40 251,46 245,49Z' stroke-width='.6'/%3E%3Cpath d='M231,35 C234,29 240,27 244,29 C248,31 248,39 244,41 C240,43 234,41 231,35Z' stroke-width='.6'/%3E%3Cpath d='M259,35 C256,29 250,27 246,29 C242,31 242,39 246,41 C250,43 256,41 259,35Z' stroke-width='.6'/%3E%3C!-- bottom-left bud --%3E%3Cellipse cx='35' cy='245' rx='14' ry='14' stroke-width='.6'/%3E%3Cellipse cx='35' cy='245' rx='8' ry='8' stroke-width='.5'/%3E%3Cpath d='M35,231 C29,234 27,240 29,244 C31,248 39,248 41,244 C43,240 41,234 35,231Z' stroke-width='.6'/%3E%3Cpath d='M35,259 C29,256 27,250 29,246 C31,242 39,242 41,246 C43,250 41,256 35,259Z' stroke-width='.6'/%3E%3Cpath d='M21,245 C24,239 30,237 34,239 C38,241 38,249 34,251 C30,253 24,251 21,245Z' stroke-width='.6'/%3E%3Cpath d='M49,245 C46,239 40,237 36,239 C32,241 32,249 36,251 C40,253 46,251 49,245Z' stroke-width='.6'/%3E%3C!-- bottom-right bud --%3E%3Cellipse cx='245' cy='245' rx='14' ry='14' stroke-width='.6'/%3E%3Cellipse cx='245' cy='245' rx='8' ry='8' stroke-width='.5'/%3E%3Cpath d='M245,231 C239,234 237,240 239,244 C241,248 249,248 251,244 C253,240 251,234 245,231Z' stroke-width='.6'/%3E%3Cpath d='M245,259 C239,256 237,250 239,246 C241,242 249,242 251,246 C253,250 251,256 245,259Z' stroke-width='.6'/%3E%3Cpath d='M231,245 C234,239 240,237 244,239 C248,241 248,249 244,251 C240,253 234,251 231,245Z' stroke-width='.6'/%3E%3Cpath d='M259,245 C256,239 250,237 246,239 C242,241 242,249 246,251 C250,253 256,251 259,245Z' stroke-width='.6'/%3E%3C!-- ─── VINE TENDRILS ──────────────── --%3E%3C!-- top --%3E%3Cpath d='M140,112 C138,95 136,82 128,70 C120,58 108,54 100,50' stroke-width='.8'/%3E%3Cpath d='M140,112 C142,95 144,82 152,70 C160,58 172,54 180,50' stroke-width='.8'/%3E%3C!-- bottom --%3E%3Cpath d='M140,168 C138,185 136,198 128,210 C120,222 108,226 100,230' stroke-width='.8'/%3E%3Cpath d='M140,168 C142,185 144,198 152,210 C160,222 172,226 180,230' stroke-width='.8'/%3E%3C!-- left --%3E%3Cpath d='M112,140 C95,138 82,136 70,128 C58,120 54,108 50,100' stroke-width='.8'/%3E%3Cpath d='M112,140 C95,142 82,144 70,152 C58,160 54,172 50,180' stroke-width='.8'/%3E%3C!-- right --%3E%3Cpath d='M168,140 C185,138 198,136 210,128 C222,120 226,108 230,100' stroke-width='.8'/%3E%3Cpath d='M168,140 C185,142 198,144 210,152 C222,160 226,172 230,180' stroke-width='.8'/%3E%3C!-- ─── LEAF CLUSTERS ON VINES ─────── --%3E%3C!-- top-left vine leaves --%3E%3Cpath d='M128,88 C122,82 118,86 120,92 C122,96 128,96 128,88Z' stroke-width='.6'/%3E%3Cpath d='M120,79 C126,75 130,79 128,85 C126,89 120,87 120,79Z' stroke-width='.6'/%3E%3C!-- top-right vine leaves --%3E%3Cpath d='M152,88 C158,82 162,86 160,92 C158,96 152,96 152,88Z' stroke-width='.6'/%3E%3Cpath d='M160,79 C154,75 150,79 152,85 C154,89 160,87 160,79Z' stroke-width='.6'/%3E%3C!-- bottom-left --%3E%3Cpath d='M128,192 C122,198 118,194 120,188 C122,184 128,184 128,192Z' stroke-width='.6'/%3E%3Cpath d='M120,201 C126,205 130,201 128,195 C126,191 120,193 120,201Z' stroke-width='.6'/%3E%3C!-- bottom-right --%3E%3Cpath d='M152,192 C158,198 162,194 160,188 C158,184 152,184 152,192Z' stroke-width='.6'/%3E%3Cpath d='M160,201 C154,205 150,201 152,195 C154,191 160,193 160,201Z' stroke-width='.6'/%3E%3C!-- left-top --%3E%3Cpath d='M88,128 C82,122 86,118 92,120 C96,122 96,128 88,128Z' stroke-width='.6'/%3E%3Cpath d='M79,120 C75,126 79,130 85,128 C89,126 87,120 79,120Z' stroke-width='.6'/%3E%3C!-- left-bottom --%3E%3Cpath d='M88,152 C82,158 86,162 92,160 C96,158 96,152 88,152Z' stroke-width='.6'/%3E%3Cpath d='M79,160 C75,154 79,150 85,152 C89,154 87,160 79,160Z' stroke-width='.6'/%3E%3C!-- right-top --%3E%3Cpath d='M192,128 C198,122 194,118 188,120 C184,122 184,128 192,128Z' stroke-width='.6'/%3E%3Cpath d='M201,120 C205,126 201,130 195,128 C191,126 193,120 201,120Z' stroke-width='.6'/%3E%3C!-- right-bottom --%3E%3Cpath d='M192,152 C198,158 194,162 188,160 C184,158 184,152 192,152Z' stroke-width='.6'/%3E%3Cpath d='M201,160 C205,154 201,150 195,152 C191,154 193,160 201,160Z' stroke-width='.6'/%3E%3C!-- ─── DECORATIVE DIAMOND FRAME ───── --%3E%3Cpath d='M140,50 L230,140 L140,230 L50,140Z' stroke-width='.5' stroke-dasharray='3,5'/%3E%3Cpath d='M140,60 L220,140 L140,220 L60,140Z' stroke-width='.4' stroke-dasharray='2,6'/%3E%3C!-- ─── CORNER SWIRLS ──────────────── --%3E%3Cpath d='M0,0 C10,5 18,8 20,18 C22,26 16,32 10,28 C4,24 6,16 14,15 C18,14 22,18 20,24' stroke-width='.7'/%3E%3Cpath d='M280,0 C270,5 262,8 260,18 C258,26 264,32 270,28 C276,24 274,16 266,15 C262,14 258,18 260,24' stroke-width='.7'/%3E%3Cpath d='M0,280 C10,275 18,272 20,262 C22,254 16,248 10,252 C4,256 6,264 14,265 C18,266 22,262 20,256' stroke-width='.7'/%3E%3Cpath d='M280,280 C270,275 262,272 260,262 C258,254 264,248 270,252 C276,256 274,264 266,265 C262,266 258,262 260,256' stroke-width='.7'/%3E%3C!-- ─── MID-EDGE SMALL FLOWERS ─────── --%3E%3Cellipse cx='140' cy='14' rx='7' ry='7' stroke-width='.5'/%3E%3Cellipse cx='140' cy='266' rx='7' ry='7' stroke-width='.5'/%3E%3Cellipse cx='14' cy='140' rx='7' ry='7' stroke-width='.5'/%3E%3Cellipse cx='266' cy='140' rx='7' ry='7' stroke-width='.5'/%3E%3Cpath d='M140,7 C137,10 137,14 140,14 C143,14 143,10 140,7Z' stroke-width='.5'/%3E%3Cpath d='M140,21 C137,18 137,14 140,14 C143,14 143,18 140,21Z' stroke-width='.5'/%3E%3Cpath d='M133,14 C136,11 140,11 140,14 C140,17 136,17 133,14Z' stroke-width='.5'/%3E%3Cpath d='M147,14 C144,11 140,11 140,14 C140,17 144,17 147,14Z' stroke-width='.5'/%3E%3C!-- dots / stamens --%3E%3Ccircle cx='140' cy='140' r='2.5' stroke-width='.8'/%3E%3Ccircle cx='35' cy='35' r='1.5' stroke-width='.7'/%3E%3Ccircle cx='245' cy='35' r='1.5' stroke-width='.7'/%3E%3Ccircle cx='35' cy='245' r='1.5' stroke-width='.7'/%3E%3Ccircle cx='245' cy='245' r='1.5' stroke-width='.7'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%23d4a853' stroke-opacity='.055'%3E%3C!-- small centre bloom --%3E%3Ccircle cx='70' cy='70' r='18' stroke-width='.5'/%3E%3Ccircle cx='70' cy='70' r='10' stroke-width='.4'/%3E%3Cpath d='M70,52 C65,57 64,63 67,68 C70,73 73,73 76,68 C79,63 78,57 70,52Z' stroke-width='.55'/%3E%3Cpath d='M70,88 C65,83 64,77 67,72 C70,67 73,67 76,72 C79,77 78,83 70,88Z' stroke-width='.55'/%3E%3Cpath d='M52,70 C57,65 63,64 68,67 C73,70 73,73 68,76 C63,79 57,78 52,70Z' stroke-width='.55'/%3E%3Cpath d='M88,70 C83,65 77,64 72,67 C67,70 67,73 72,76 C77,79 83,78 88,70Z' stroke-width='.55'/%3E%3C!-- diagonal tendrils --%3E%3Cpath d='M56,56 C52,46 44,42 36,38' stroke-width='.6'/%3E%3Cpath d='M56,56 C46,52 42,44 38,36' stroke-width='.6'/%3E%3Cpath d='M84,56 C88,46 96,42 104,38' stroke-width='.6'/%3E%3Cpath d='M84,56 C94,52 98,44 102,36' stroke-width='.6'/%3E%3Cpath d='M56,84 C52,94 44,98 36,102' stroke-width='.6'/%3E%3Cpath d='M56,84 C46,88 42,96 38,104' stroke-width='.6'/%3E%3Cpath d='M84,84 C88,94 96,98 104,102' stroke-width='.6'/%3E%3Cpath d='M84,84 C94,88 98,96 102,104' stroke-width='.6'/%3E%3C!-- tiny leaves --%3E%3Cpath d='M46,46 C43,42 46,39 49,42 C51,45 49,48 46,46Z' stroke-width='.5'/%3E%3Cpath d='M94,46 C97,42 94,39 91,42 C89,45 91,48 94,46Z' stroke-width='.5'/%3E%3Cpath d='M46,94 C43,98 46,101 49,98 C51,95 49,92 46,94Z' stroke-width='.5'/%3E%3Cpath d='M94,94 C97,98 94,101 91,98 C89,95 91,92 94,94Z' stroke-width='.5'/%3E%3C!-- edge buds --%3E%3Ccircle cx='70' cy='4' r='4' stroke-width='.45'/%3E%3Ccircle cx='70' cy='136' r='4' stroke-width='.45'/%3E%3Ccircle cx='4' cy='70' r='4' stroke-width='.45'/%3E%3Ccircle cx='136' cy='70' r='4' stroke-width='.45'/%3E%3Ccircle cx='0' cy='0' r='4' stroke-width='.45'/%3E%3Ccircle cx='140' cy='0' r='4' stroke-width='.45'/%3E%3Ccircle cx='0' cy='140' r='4' stroke-width='.45'/%3E%3Ccircle cx='140' cy='140' r='4' stroke-width='.45'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:
+    100% 100%,
+    100% 100%,
+    280px 280px,
+    140px 140px;
+  background-position:
+    center center,
+    center center,
+    0 0,
+    70px 70px;
+  background-repeat: no-repeat, no-repeat, repeat, repeat;
+  color: #f5f5f5;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/* ════ BODY SHIMMER: Pulsing gold radial glow overlay ════ */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 60% 50% at 50% 50%,
+    rgba(212, 168, 83, 0.055) 0,
+    transparent 70%
+  );
+  pointer-events: none;
+  z-index: 0;
+  animation: floralShimmer 8s ease-in-out infinite;
+}
+@keyframes floralShimmer {
+  0,
+  100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* ════════════════════════════════════════
+   GRAIN OVERLAY
+   Film-noise SVG texture fixed over viewport.
+   ════════════════════════════════════════ */
+.grain-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.035;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translateZ(0);
+}
+
+/* ════════════════════════════════════════
+   CUSTOM CURSOR
+   Gold dot + larger ring that follow mouse.
+   Hidden on touch devices (hover:none).
+   ════════════════════════════════════════ */
+#custom-cursor-dot {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background-color: #d4a853;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 10000;
+  left: 0;
+  top: 0;
+  will-change: transform;
+}
+#custom-cursor-ring {
+  position: fixed;
+  width: 35px;
+  height: 35px;
+  border: 1px solid rgba(212, 168, 83, 0.4);
+  border-radius: 50%;
+  pointer-events: none;
+  transition: transform 0.12s cubic-bezier(0.2,1,0.2,1), width 0.3s ease, height 0.3s ease, border-color 0.3s ease;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  will-change: transform;
+}
+@media (hover: none) {
+  #custom-cursor-dot,
+  #custom-cursor-ring {
+    display: none !important;
+  }
+}
+
+/* ════════════════════════════════════════
+   ENVELOPE: Outer wrapper with perspective
+   for 3D flap-open effect.
+   ════════════════════════════════════════ */
+.envelope-container {
+  perspective: 1200px;
+  filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.7));
+}
+
+/* ════ ENVELOPE BOX: Dark mahogany body with gold border ════ */
+.envelope {
+  position: relative;
+  width: 410px;
+  height: 288px;
+  background: linear-gradient(
+    160deg,
+    #2e1205 0,
+    #3d1a07 30%,
+    #2a0f04 60%,
+    #381608 100%
+  );
+  border-radius: 8px;
+  box-shadow:
+    0 0 0 2px #c8901e,
+    0 0 0 5px rgba(180, 120, 20, 0.3),
+    0 0 0 7px rgba(212, 168, 83, 0.12),
+    0 8px 30px rgba(0, 0, 0, 0.6),
+    0 20px 60px rgba(0, 0, 0, 0.75),
+    inset 0 0 80px rgba(212, 140, 30, 0.05);
+  transform-style: preserve-3d;
+  transition: transform 0.5s ease;
+  animation: envelopeFloat 3.5s ease-in-out infinite;
+  overflow: visible;
+  will-change: transform;
+}
+@keyframes envelopeFloat {
+  0,
+  100% {
+    transform: translateY(0) rotateX(1deg);
+  }
+  50% {
+    transform: translateY(-10px) rotateX(1deg);
+  }
+}
+@media (max-width: 480px) {
+  .envelope {
+    width: 310px;
+    height: 218px;
+  }
+}
+
+/* ════════════════════════════════════════
+   ENVELOPE FLAP
+   Triangle-shaped gold lid that rotates
+   rotateX(-180deg) on .open to reveal card.
+   ════════════════════════════════════════ */
+.envelope-flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    170deg,
+    #f5c030 0,
+    #d4940a 20%,
+    #c8880e 40%,
+    #d9a020 60%,
+    #e8b830 80%,
+    #f0c840 100%
+  );
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 44%,
+    90% 51%,
+    80% 59%,
+    70% 67%,
+    62% 76%,
+    56% 82%,
+    50% 86%,
+    44% 82%,
+    38% 76%,
+    30% 67%,
+    20% 59%,
+    10% 51%,
+    0 44%
+  );
+  transform-origin: top center;
+  transition: transform 0.85s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 3;
+  backface-visibility: hidden;
+  box-shadow: inset 0 -4px 20px rgba(120, 60, 0, 0.25);
+}
+.envelope-flap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='rgba(70,30,5,.38)' stroke-width='0.9'%3E%3Cpath d='M0,40 C8,32 16,28 24,32 C32,36 36,44 44,44 C52,44 60,36 68,32 C76,28 80,30 80,30' stroke-linecap='round' stroke-width='1.1'/%3E%3Cpath d='M0,50 C8,42 16,38 24,42 C32,46 36,54 44,54 C52,54 60,46 68,42 C76,38 80,40 80,40' stroke-linecap='round' stroke-width='.9'/%3E%3Cpath d='M0,60 C8,52 16,48 24,52 C32,56 36,64 44,64 C52,64 60,56 68,52 C76,48 80,50 80,50' stroke-linecap='round' stroke-width='.75'/%3E%3Cpath d='M0,20 C8,12 16,8 24,12 C32,16 36,24 44,24 C52,24 60,16 68,12 C76,8 80,10 80,10' stroke-linecap='round' stroke-width='.95'/%3E%3Cpath d='M0,10 C8,2 16,-2 24,2 C32,6 36,14 44,14 C52,14 60,6 68,2 C76,-2 80,0 80,0' stroke-linecap='round' stroke-width='.8'/%3E%3Cpath d='M0,70 C8,62 16,58 24,62 C32,66 36,74 44,74 C52,74 60,66 68,62 C76,58 80,60 80,60' stroke-linecap='round' stroke-width='.7'/%3E%3Cpath d='M0,80 C8,72 16,68 24,72 C32,76 36,80 44,80' stroke-linecap='round' stroke-width='.65'/%3E%3Ccircle cx='24' cy='32' r='5' stroke-width='.7'/%3E%3Ccircle cx='44' cy='44' r='5' stroke-width='.7'/%3E%3Ccircle cx='64' cy='32' r='5' stroke-width='.7'/%3E%3Ccircle cx='24' cy='12' r='4' stroke-width='.65'/%3E%3Ccircle cx='44' cy='24' r='4' stroke-width='.65'/%3E%3Ccircle cx='64' cy='12' r='4' stroke-width='.65'/%3E%3Ccircle cx='24' cy='52' r='4' stroke-width='.6'/%3E%3Ccircle cx='44' cy='64' r='4' stroke-width='.6'/%3E%3Ccircle cx='64' cy='52' r='4' stroke-width='.6'/%3E%3Cpath d='M24,27 C21,23 22,19 25,20 C28,21 28,25 26,27 C24,29 22,28 24,27Z' stroke-width='.6'/%3E%3Cpath d='M44,39 C41,35 42,31 45,32 C48,33 48,37 46,39 C44,41 42,40 44,39Z' stroke-width='.6'/%3E%3Cpath d='M64,27 C67,23 66,19 63,20 C60,21 60,25 62,27 C64,29 66,28 64,27Z' stroke-width='.6'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 80px;
+  opacity: 0.9;
+}
+.envelope-flap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 220, 0.3) 0,
+    rgba(255, 255, 180, 0.12) 30%,
+    transparent 55%,
+    rgba(120, 60, 0, 0.12) 100%
+  );
+}
+
+/* ════ FLAP OPEN STATE: Rotated flat/hidden behind envelope ════ */
+.envelope-flap.open {
+  transform: rotateX(-180deg);
+  z-index: 1;
+}
+
+/* ════ ENVELOPE POCKET: Lower-half decorative panel ════ */
+.envelope-pocket {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    8deg,
+    #7a3c06 0,
+    #9a5010 20%,
+    #b86818 45%,
+    #9a4e0c 70%,
+    #7a3c06 100%
+  );
+  clip-path: polygon(
+    0 100%,
+    100% 100%,
+    100% 53%,
+    93% 47%,
+    84% 42%,
+    72% 38%,
+    60% 35%,
+    50% 34%,
+    40% 35%,
+    28% 38%,
+    16% 42%,
+    7% 47%,
+    0 53%
+  );
+  z-index: 2;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+.envelope-pocket::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='70' height='70' viewBox='0 0 70 70'%3E%3Cg fill='none' stroke='rgba(80,38,8,.44)' stroke-width='0.88'%3E%3Ccircle cx='35' cy='35' r='20' stroke-width='.72'/%3E%3Ccircle cx='35' cy='35' r='12' stroke-width='.65'/%3E%3Ccircle cx='35' cy='35' r='6' stroke-width='.58'/%3E%3Ccircle cx='35' cy='35' r='2.5' stroke-width='.52'/%3E%3Cpath d='M35,15 C29,17 26,23 28,29 C30,35 35,36 38,32 C42,27 40,17 35,15Z' stroke-width='.82'/%3E%3Cpath d='M35,55 C29,53 26,47 28,41 C30,35 35,34 38,38 C42,43 40,53 35,55Z' stroke-width='.82'/%3E%3Cpath d='M15,35 C17,29 23,26 29,28 C35,30 36,35 32,38 C27,42 17,40 15,35Z' stroke-width='.82'/%3E%3Cpath d='M55,35 C53,29 47,26 41,28 C35,30 34,35 38,38 C43,42 53,40 55,35Z' stroke-width='.82'/%3E%3Cpath d='M21,21 C18,16 20,11 25,12 C29,13 30,18 27,22 C24,25 21,22 21,21Z' stroke-width='.72'/%3E%3Cpath d='M49,21 C52,16 50,11 45,12 C41,13 40,18 43,22 C46,25 49,22 49,21Z' stroke-width='.72'/%3E%3Cpath d='M21,49 C18,54 20,59 25,58 C29,57 30,52 27,48 C24,45 21,48 21,49Z' stroke-width='.72'/%3E%3Cpath d='M49,49 C52,54 50,59 45,58 C41,57 40,52 43,48 C46,45 49,48 49,49Z' stroke-width='.72'/%3E%3Cpath d='M35,15 C33,8 31,3 28,0 M35,15 C37,8 39,3 42,0' stroke-width='.65'/%3E%3Cpath d='M35,55 C33,62 31,67 28,70 M35,55 C37,62 39,67 42,70' stroke-width='.65'/%3E%3Cpath d='M15,35 C8,33 3,31 0,28 M15,35 C8,37 3,39 0,42' stroke-width='.65'/%3E%3Cpath d='M55,35 C62,33 67,31 70,28 M55,35 C62,37 67,39 70,42' stroke-width='.65'/%3E%3Cpath d='M28,4 C26,0 22,0 21,4 C20,8 24,10 26,8 C28,6 28,4 28,4Z' stroke-width='.6'/%3E%3Cpath d='M42,4 C44,0 48,0 49,4 C50,8 46,10 44,8 C42,6 42,4 42,4Z' stroke-width='.6'/%3E%3Cpath d='M28,66 C26,70 22,70 21,66 C20,62 24,60 26,62 C28,64 28,66 28,66Z' stroke-width='.6'/%3E%3Cpath d='M42,66 C44,70 48,70 49,66 C50,62 46,60 44,62 C42,64 42,66 42,66Z' stroke-width='.6'/%3E%3Cpath d='M4,28 C0,26 0,22 4,21 C8,20 10,24 8,26 C6,28 4,28 4,28Z' stroke-width='.6'/%3E%3Cpath d='M4,42 C0,44 0,48 4,49 C8,50 10,46 8,44 C6,42 4,42 4,42Z' stroke-width='.6'/%3E%3Cpath d='M66,28 C70,26 70,22 66,21 C62,20 60,24 62,26 C64,28 66,28 66,28Z' stroke-width='.6'/%3E%3Cpath d='M66,42 C70,44 70,48 66,49 C62,50 60,46 62,44 C64,42 66,42 66,42Z' stroke-width='.6'/%3E%3Cellipse cx='0' cy='0' rx='10' ry='10' stroke-width='.5'/%3E%3Cellipse cx='70' cy='0' rx='10' ry='10' stroke-width='.5'/%3E%3Cellipse cx='0' cy='70' rx='10' ry='10' stroke-width='.5'/%3E%3Cellipse cx='70' cy='70' rx='10' ry='10' stroke-width='.5'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 70px 70px;
+  opacity: 0.92;
+}
+.envelope-pocket::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.12) 0,
+    transparent 50%,
+    rgba(255, 255, 255, 0.1) 100%
+  );
+}
+
+/* ════ CENTER RIBBON: Thin vertical gold line on front ════ */
+.envelope-ribbon-v {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 3px;
+  background: linear-gradient(
+    180deg,
+    transparent 0,
+    rgba(212, 168, 40, 0.5) 10%,
+    rgba(212, 168, 40, 0.7) 50%,
+    rgba(212, 168, 40, 0.5) 90%,
+    transparent 100%
+  );
+  z-index: 4;
+}
+.envelope-ribbon-v::before {
+  content: none;
+}
+.envelope-ribbon-v::after {
+  content: none;
+}
+
+/* ════════════════════════════════════════
+   ENVELOPE CARD
+   Cream card inside the envelope.
+   .reveal → slides up & scales to show greeting.
+   ════════════════════════════════════════ */
+.envelope-card {
+  position: absolute;
+  bottom: 10px;
+  left: 5%;
+  width: 90%;
+  height: 85%;
+  background: linear-gradient(160deg, #fffef8 0, #faf6ec 100%);
+  border: 1px solid rgba(212, 168, 83, 0.3);
+  box-shadow:
+    inset 0 0 20px rgba(212, 168, 83, 0.06),
+    0 2px 10px rgba(0, 0, 0, 0.12);
+  z-index: 1;
+  transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateY(0);
+  border-radius: 6px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.envelope-card.reveal {
+  transform: translateY(-178px) scale(1.05);
+  z-index: 6;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.65);
+}
+@media (max-width: 480px) {
+  .envelope-card.reveal {
+    transform: translateY(-135px) scale(1.05);
+  }
+}
+
+/* ════════════════════════════════════════
+   WAX SEAL
+   Clickable element over the envelope flap.
+   .split → shrinks + fades when clicked.
+   ════════════════════════════════════════ */
+.wax-seal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 130px;
+  height: 212px;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: transparent;
+  font-size: 0;
+  z-index: 6;
+  cursor: pointer;
+  transition:
+    transform 0.55s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.55s ease;
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.5))
+    drop-shadow(0 2px 8px rgba(0, 0, 0, 0.3));
+}
+.wax-seal:hover {
+  transform: translate(-50%, -50%) scale(1.07);
+  filter: drop-shadow(0 12px 28px rgba(180, 120, 0, 0.4))
+    drop-shadow(0 3px 8px rgba(0, 0, 0, 0.3));
+}
+.wax-seal.split {
+  transform: translate(-50%, -50%) scale(0.05) rotate(30deg);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ════ GOLD PARTICLE: Burst effect when seal is broken ════ */
+.gold-particle {
+  position: absolute;
+  background: radial-gradient(
+    circle,
+    rgba(212, 168, 83, 0.8) 0,
+    rgba(212, 168, 83, 0) 70%
+  );
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* ════════════════════════════════════════
+   ROSE PETAL
+   Falling petal animation on envelope open.
+   ════════════════════════════════════════ */
+.rose-petal {
+  position: fixed;
+  top: -20px;
+  width: 14px;
+  height: 18px;
+  background: radial-gradient(ellipse at center, #ff758f 0, #d90429 100%);
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  pointer-events: none;
+  z-index: 1000;
+  opacity: 0.8;
+  animation: fallPetal 5s linear forwards;
+}
+@keyframes fallPetal {
+  0 {
+    transform: translateY(0) rotate(0deg) translateX(0);
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg) translateX(120px);
+  }
+}
+@keyframes floatParticle {
+  0 {
+    transform: translateY(100%) translateX(0) scale(1);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.8;
+  }
+  90% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-100%) translateX(80px) scale(0.6);
+    opacity: 0;
+  }
+}
+
+/* ════ WOODEN PEG: Decorative top pin on gallery photos ════ */
+.wooden-peg {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 10px;
+  height: 22px;
+  background: linear-gradient(to right, #a0522d 0, #8b4513 100%);
+  border-radius: 1px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  z-index: 10;
+}
+.wooden-peg::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 2px;
+  width: 6px;
+  height: 3px;
+  background: #5c2d12;
+  border-radius: 1px;
+}
+
+/* ════════════════════════════════════════
+   VINYL RECORD PLAYER
+   .vinyl-grooves  – concentric groove rings
+   .vinyl-reflection – conic light sheen
+   .vinyl-spinning  – rotation animation
+   .tonearm         – rotates into play position
+   ════════════════════════════════════════ */
+.vinyl-grooves {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: repeating-radial-gradient(
+    circle,
+    #151515 0,
+    #151515 2px,
+    #1e1e1e 3px,
+    #151515 4px
+  );
+  opacity: 0.9;
+}
+.vinyl-reflection {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0,
+    rgba(255, 255, 255, 0.04) 15%,
+    transparent 30%,
+    transparent 50%,
+    rgba(255, 255, 255, 0.04) 65%,
+    transparent 80%,
+    transparent 100%
+  );
+  opacity: 0.5;
+  pointer-events: none;
+}
+.vinyl-spinning {
+  animation: rotateVinyl 3s linear infinite;
+}
+.vinyl-paused {
+  animation-play-state: paused;
+}
+@keyframes rotateVinyl {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.tonearm {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 140px;
+  height: 80px;
+  transform-origin: 125px 25px;
+  transform: rotate(-15deg);
+  transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+  z-index: 20;
+}
+.tonearm.playing {
+  transform: rotate(18deg);
+}
+
+/* ════ EQ BARS: Bouncing equalizer indicator on now-playing ════ */
+.eq-bar {
+  width: 3px;
+  height: 12px;
+  background-color: #d4a853;
+  animation: eqBounce 1s ease-in-out infinite alternate;
+  transform-origin: bottom;
+}
+.eq-bar-1 {
+  animation-delay: 0.1s;
+}
+.eq-bar-2 {
+  animation-delay: 0.3s;
+}
+.eq-bar-3 {
+  animation-delay: 0.5s;
+}
+@keyframes eqBounce {
+  0 {
+    transform: scaleY(0.2);
+  }
+  100% {
+    transform: scaleY(1);
+  }
+}
+
+/* ════════════════════════════════════════
+   SCROLL REVEAL
+   Elements start invisible + shifted down.
+   JS adds .visible to trigger fade-in.
+   ════════════════════════════════════════ */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s cubic-bezier(0.2, 1, 0.2, 1);
+}
+.scroll-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ════ ABOUT PHOTO: 3D preserve for bouquet canvas tilt effect ════ */
+#about-photo {
+  transform-style: preserve-3d;
+  cursor: pointer;
+}
+
+/* ════ BOUQUET SVG: GPU-composited, no transition (JS animates) ════ */
+#bouquet-svg {
+  transform-style: preserve-3d;
+  will-change: transform;
+  transform-origin: 50% 80%;
+  transition: none;
+}
+
+/* ════════════════════════════════════════
+   ROSE GLOW ANIMATIONS
+   Three variants for crimson / pink / gold roses.
+   ════════════════════════════════════════ */
+/* ════ ROSE GLOW: Opacity pulse — ringan, tidak pakai SVG filter runtime ════ */
+@keyframes rosePulse {
+  0%, 100% { opacity: 0.82; }
+  50%       { opacity: 1;    }
+}
+@keyframes rosePulsePink {
+  0%, 100% { opacity: 0.78; }
+  50%       { opacity: 1;    }
+}
+@keyframes rosePulseGold {
+  0%, 100% { opacity: 0.80; }
+  50%       { opacity: 1;    }
+}
+#rose-crimson  { animation: rosePulse     4s   ease-in-out infinite;       }
+#rose-pink     { animation: rosePulsePink 4.5s ease-in-out infinite 0.5s;  }
+#rose-champagne{ animation: rosePulseGold 3.8s ease-in-out infinite 1s;    }
+
+/* ════ SPARKLE TWINKLE: Ambient star twinkle on bouquet ════ */
+@keyframes sparkleTwinkle {
+  0,
+  100% {
+    opacity: 0.2;
+    transform: scale(0.7);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.2);
+  }
+}
+.ambient-sparkles circle {
+  animation: sparkleTwinkle 2.2s ease-in-out infinite;
+}
+.ambient-sparkles circle:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.ambient-sparkles circle:nth-child(3) {
+  animation-delay: 0.8s;
+}
+.ambient-sparkles circle:nth-child(4) {
+  animation-delay: 1.2s;
+}
+.ambient-sparkles circle:nth-child(5) {
+  animation-delay: 1.6s;
+}
+.ambient-sparkles circle:nth-child(6) {
+  animation-delay: 0.6s;
+}
+.ambient-sparkles circle:nth-child(7) {
+  animation-delay: 1.8s;
+}
+.ambient-sparkles circle:nth-child(8) {
+  animation-delay: 0.2s;
+}
+#bouquet-hint {
+  transition: opacity 0.5s;
+}
+#about-photo:hover #bouquet-hint,
+#about-photo:active #bouquet-hint {
+  opacity: 0 !important;
+}
+
+/* ════ ENVELOPE SCREEN PATTERN: Batik-style botanical repeat ════ */
+#envelope-screen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='rgba(70,35,8,.14)' stroke-width='.7'%3E%3Cellipse cx='100' cy='50' rx='30' ry='46'/%3E%3Cellipse cx='100' cy='150' rx='30' ry='46'/%3E%3Cellipse cx='50' cy='100' rx='46' ry='30'/%3E%3Cellipse cx='150' cy='100' rx='46' ry='30'/%3E%3Ccircle cx='100' cy='100' r='16' stroke-width='.6'/%3E%3Ccircle cx='100' cy='100' r='8' stroke-width='.5'/%3E%3Ccircle cx='100' cy='100' r='4' stroke-width='.45'/%3E%3Cellipse cx='100' cy='50' rx='12' ry='20' stroke='rgba(70,35,8,.10)'/%3E%3Cellipse cx='100' cy='150' rx='12' ry='20' stroke='rgba(70,35,8,.10)'/%3E%3Cellipse cx='50' cy='100' rx='20' ry='12' stroke='rgba(70,35,8,.10)'/%3E%3Cellipse cx='150' cy='100' rx='20' ry='12' stroke='rgba(70,35,8,.10)'/%3E%3Cpath d='M100,8 C94,12 90,20 93,28 C96,34 104,34 107,28 C110,20 106,12 100,8Z' stroke='rgba(70,35,8,.12)'/%3E%3Cpath d='M100,192 C94,188 90,180 93,172 C96,166 104,166 107,172 C110,180 106,188 100,192Z' stroke='rgba(70,35,8,.12)'/%3E%3Cpath d='M8,100 C12,94 20,90 28,93 C34,96 34,104 28,107 C20,110 12,106 8,100Z' stroke='rgba(70,35,8,.12)'/%3E%3Cpath d='M192,100 C188,94 180,90 172,93 C166,96 166,104 172,107 C180,110 188,106 192,100Z' stroke='rgba(70,35,8,.12)'/%3E%3Cpath d='M100,0 L200,100 L100,200 L0,100 Z' stroke-width='.3' stroke-dasharray='3,12' stroke='rgba(70,35,8,.08)'/%3E%3Ccircle cx='0' cy='0' r='20' stroke-width='.4' stroke='rgba(70,35,8,.10)'/%3E%3Ccircle cx='200' cy='0' r='20' stroke-width='.4' stroke='rgba(70,35,8,.10)'/%3E%3Ccircle cx='0' cy='200' r='20' stroke-width='.4' stroke='rgba(70,35,8,.10)'/%3E%3Ccircle cx='200' cy='200' r='20' stroke-width='.4' stroke='rgba(70,35,8,.10)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 200px 200px;
+  background-repeat: repeat;
+  background-position: 0 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 1;
+}
+
+/* ════ ENVELOPE TEXTURE OVERLAY: Rose mandala background pattern ════ */
+.envelope::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='rgba(90,45,10,.42)' stroke-width='0.85'%3E%3Ccircle cx='60' cy='60' r='26' stroke-width='.72'/%3E%3Ccircle cx='60' cy='60' r='18' stroke-width='.62'/%3E%3Ccircle cx='60' cy='60' r='10' stroke-width='.55'/%3E%3Ccircle cx='60' cy='60' r='4' stroke-width='.48'/%3E%3Cellipse cx='60' cy='60' rx='26' ry='13' stroke-width='.65'/%3E%3Cellipse cx='60' cy='60' rx='13' ry='26' stroke-width='.65'/%3E%3Cpath d='M60,34 C54,36 50,42 52,48 C54,54 60,56 64,52 C70,46 68,36 60,34Z' stroke-width='.8'/%3E%3Cpath d='M60,86 C54,84 50,78 52,72 C54,66 60,64 64,68 C70,74 68,84 60,86Z' stroke-width='.8'/%3E%3Cpath d='M34,60 C36,54 42,50 48,52 C54,54 56,60 52,64 C46,70 36,68 34,60Z' stroke-width='.8'/%3E%3Cpath d='M86,60 C84,54 78,50 72,52 C66,54 64,60 68,64 C74,70 84,68 86,60Z' stroke-width='.8'/%3E%3Cpath d='M42,42 C38,36 40,30 46,30 C52,30 54,36 50,40 C46,44 42,44 42,42Z' stroke-width='.72'/%3E%3Cpath d='M78,42 C82,36 80,30 74,30 C68,30 66,36 70,40 C74,44 78,44 78,42Z' stroke-width='.72'/%3E%3Cpath d='M42,78 C38,84 40,90 46,90 C52,90 54,84 50,80 C46,76 42,76 42,78Z' stroke-width='.72'/%3E%3Cpath d='M78,78 C82,84 80,90 74,90 C68,90 66,84 70,80 C74,76 78,76 78,78Z' stroke-width='.72'/%3E%3Cpath d='M60,34 C58,24 54,16 48,8 C42,2 34,0 26,0' stroke-width='.7'/%3E%3Cpath d='M60,34 C62,24 66,16 72,8 C78,2 86,0 94,0' stroke-width='.7'/%3E%3Cpath d='M60,86 C58,96 54,104 48,112 C42,118 34,120 26,120' stroke-width='.7'/%3E%3Cpath d='M60,86 C62,96 66,104 72,112 C78,118 86,120 94,120' stroke-width='.7'/%3E%3Cpath d='M34,60 C24,58 16,54 8,48 C2,42 0,34 0,26' stroke-width='.7'/%3E%3Cpath d='M34,60 C24,62 16,66 8,72 C2,78 0,86 0,94' stroke-width='.7'/%3E%3Cpath d='M86,60 C96,58 104,54 112,48 C118,42 120,34 120,26' stroke-width='.7'/%3E%3Cpath d='M86,60 C96,62 104,66 112,72 C118,78 120,86 120,94' stroke-width='.7'/%3E%3Cpath d='M50,16 C46,12 48,8 52,10 C54,13 52,17 50,16Z' stroke-width='.58'/%3E%3Cpath d='M70,16 C74,12 72,8 68,10 C66,13 68,17 70,16Z' stroke-width='.58'/%3E%3Cpath d='M50,104 C46,108 48,112 52,110 C54,107 52,103 50,104Z' stroke-width='.58'/%3E%3Cpath d='M70,104 C74,108 72,112 68,110 C66,107 68,103 70,104Z' stroke-width='.58'/%3E%3Cpath d='M16,50 C12,46 8,48 10,52 C13,54 17,52 16,50Z' stroke-width='.58'/%3E%3Cpath d='M16,70 C12,74 8,72 10,68 C13,66 17,68 16,70Z' stroke-width='.58'/%3E%3Cpath d='M104,50 C108,46 112,48 110,52 C107,54 103,52 104,50Z' stroke-width='.58'/%3E%3Cpath d='M104,70 C108,74 112,72 110,68 C107,66 103,68 104,70Z' stroke-width='.58'/%3E%3Cellipse cx='0' cy='0' rx='15' ry='15' stroke-width='.52'/%3E%3Cellipse cx='120' cy='0' rx='15' ry='15' stroke-width='.52'/%3E%3Cellipse cx='0' cy='120' rx='15' ry='15' stroke-width='.52'/%3E%3Cellipse cx='120' cy='120' rx='15' ry='15' stroke-width='.52'/%3E%3Ccircle cx='60' cy='0' r='6' stroke-width='.55'/%3E%3Ccircle cx='60' cy='120' r='6' stroke-width='.55'/%3E%3Ccircle cx='0' cy='60' r='6' stroke-width='.55'/%3E%3Ccircle cx='120' cy='60' r='6' stroke-width='.55'/%3E%3Cpath d='M60,0 C57,4 57,8 60,10 C63,8 63,4 60,0Z' stroke-width='.58'/%3E%3Cpath d='M60,120 C57,116 57,112 60,110 C63,112 63,116 60,120Z' stroke-width='.58'/%3E%3Cpath d='M0,60 C4,57 8,57 10,60 C8,63 4,63 0,60Z' stroke-width='.58'/%3E%3Cpath d='M120,60 C116,57 112,57 110,60 C112,63 116,63 120,60Z' stroke-width='.58'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 120px 120px;
+  opacity: 1;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* ════ ENVELOPE INNER BORDER: Gold inset frame + petal tile ════ */
+.envelope::after {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(212, 168, 40, 0.25);
+  box-shadow:
+    inset 0 0 0 3px rgba(212, 168, 40, 0.08),
+    inset 0 0 20px rgba(180, 100, 10, 0.12);
+  z-index: 2;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50' viewBox='0 0 50 50'%3E%3Cg fill='none' stroke='rgba(80,38,8,.22)' stroke-width='0.72'%3E%3Cpath d='M25,2 C19,6 16,12 18,18 C20,24 25,26 28,22 C32,16 30,6 25,2Z'/%3E%3Cpath d='M25,48 C19,44 16,38 18,32 C20,26 25,24 28,28 C32,34 30,44 25,48Z'/%3E%3Cpath d='M2,25 C6,19 12,16 18,18 C24,20 26,25 22,28 C16,32 6,30 2,25Z'/%3E%3Cpath d='M48,25 C44,19 38,16 32,18 C26,20 24,25 28,28 C34,32 44,30 48,25Z'/%3E%3Cpath d='M9,9 C6,4 8,0 12,2 C15,4 15,8 12,11 C10,13 9,10 9,9Z'/%3E%3Cpath d='M41,9 C44,4 42,0 38,2 C35,4 35,8 38,11 C40,13 41,10 41,9Z'/%3E%3Cpath d='M9,41 C6,46 8,50 12,48 C15,46 15,42 12,39 C10,37 9,40 9,41Z'/%3E%3Cpath d='M41,41 C44,46 42,50 38,48 C35,46 35,42 38,39 C40,37 41,40 41,41Z'/%3E%3Ccircle cx='25' cy='25' r='8' stroke-width='.58'/%3E%3Ccircle cx='25' cy='25' r='4' stroke-width='.52'/%3E%3Ccircle cx='25' cy='25' r='2' stroke-width='.48'/%3E%3Cpath d='M0,0 L25,25 L50,0' stroke-width='.32' stroke-dasharray='2,5'/%3E%3Cpath d='M0,50 L25,25 L50,50' stroke-width='.32' stroke-dasharray='2,5'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 50px 50px;
+}
+
+/* ════ REDUCED MOTION: Disable all animations for a11y ════ */
+@media (prefers-reduced-motion: reduce) {
+  .envelope,
+  body::before,
+  .gold-particle,
+  .rose-petal,
+  .wax-seal svg {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ════ CONTENT VISIBILITY: Skip offscreen layout paint (perf) ════ */
+/* ════ CONTENT VISIBILITY: Skip offscreen layout+paint (performa) ════ */
+section,
+[id$="-section"] {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 500px;
+}
+
+/* ════ MOBILE PERF: Disable grain overlay on small screens ════ */
+@media (max-width: 1024px) {
+  .grain-overlay {
+    display: none !important;
+  }
+}
+
+/* ════ LAYOUT CONTAINMENT: Batasi reflow ke dalam element ════ */
+#envelope-screen {
+  contain: layout style;
+}
+#music-player-section,
+#gallery-viewport {
+  contain: layout;
+}
+
+/* ════ MOBILE: Disable heavy animations on phones ════ */
+@media (max-width: 767px) {
+  body::before {
+    animation: none !important;
+    opacity: 0.5;
+  }
+}
+@media (max-width: 767px) {
+  #rose-crimson {
+    animation: none !important;
+    filter: none !important;
+  }
+  #rose-pink {
+    animation: none !important;
+    filter: none !important;
+  }
+  #rose-champagne {
+    animation: none !important;
+    filter: none !important;
+  }
+  .ambient-sparkles circle {
+    animation: none !important;
+  }
+}
+
+/* ════ MOBILE ENVELOPE: Simplified float + stripped background pattern ════ */
+@media (max-width: 767px) {
+  .envelope {
+    animation: envelopeFloatMobile 4s ease-in-out infinite;
+    box-shadow:
+      0 0 0 2px #c8901e,
+      0 0 0 4px rgba(180, 120, 20, 0.2),
+      0 8px 20px rgba(0, 0, 0, 0.5);
+  }
+  @keyframes envelopeFloatMobile {
+    0,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
+  }
+  body {
+    background-image:
+      radial-gradient(
+        ellipse 90% 70% at 50% 50%,
+        transparent 30%,
+        rgba(5, 1, 2, 0.72) 100%
+      ),
+      radial-gradient(
+        ellipse 55% 45% at 50% 45%,
+        rgba(100, 40, 10, 0.18) 0,
+        transparent 65%
+      ) !important;
+    background-size:
+      100% 100%,
+      100% 100% !important;
+    background-position:
+      center center,
+      center center !important;
+    background-repeat: no-repeat, no-repeat !important;
+  }
+}
+
+/* ════ GPU COMPOSITING HINTS: Hanya element yang benar-benar bergerak ════ */
+.envelope,
+#bouquet-svg,
+.vinyl-disc,
+#hero-stars-canvas {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+/* scroll-reveal JANGAN promoted — terlalu banyak layer = VRAM boros */
+.scroll-reveal {
+  backface-visibility: hidden;
+}
+
+/* ════ MOBILE INTERACTION: Faster transitions + disable hover filters ════ */
+@media (max-width: 767px) {
+  .scroll-reveal {
+    transition:
+      opacity 0.5s ease,
+      transform 0.5s ease;
+  }
+  .wax-seal {
+    transition:
+      transform 0.3s ease,
+      filter 0.3s ease;
+  }
+  .wax-seal:hover {
+    filter: none !important;
+  }
+}
+
+/* ════ MOBILE OPACITY: Slightly dim decorative patterns to save paint ════ */
+@media (max-width: 767px) {
+  .envelope::before {
+    opacity: 0.6;
+  }
+  .envelope-flap::before {
+    opacity: 0.68;
+  }
+  .envelope-pocket::before {
+    opacity: 0.62;
+  }
+}
+
+/* ════ OVERFLOW GUARD: Prevent horizontal scroll on all devices ════ */
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  /* Hint browser untuk decode async agar tidak block main thread */
+  content-visibility: auto;
+}
+/* Foto galeri: decode async, tidak block render */
+.polaroid-card img {
+  decoding: async;
+  loading: lazy;
+}
+
+/* ════ SAFE AREA: iPhone notch / home-bar padding ════ */
+@supports (padding: env(safe-area-inset-bottom)) {
+  body {
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+  #music-nudge-btn {
+    bottom: calc(90px + env(safe-area-inset-bottom));
+  }
+}
+/* ════════════════════════════════════════
+   PERFORMANCE ADDITIONS (appended)
+   content-visibility, will-change tuning,
+   and reduced-motion canvas rules.
+   ════════════════════════════════════════ */
+/* content-visibility dikonsolidasikan di bawah */
+/* ── Reduce expensive will-change to only what's needed ── */
+.vinyl-spinning {
+  will-change: transform;
+}
+.vinyl-paused {
+  will-change: auto;
+}
+/* ── Limit grain overlay rendering cost on all devices ── */
+.grain-overlay {
+  will-change: auto; /* tidak perlu GPU layer karena sudah display:none mobile */
+}
+/* ── Reduce floralShimmer animation cost ── */
+@media (max-width: 1024px) {
+  body::before {
+    animation: none !important;
+    opacity: 0.7;
+  }
+}
+/* ── Pause non-visible canvas animations via visibility ── */
+@media (prefers-reduced-motion: reduce) {
+  canvas {
+    animation: none !important;
+  }
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}/* ════════════════════════════════════════
+   FONT FAMILY UTILITIES
+   Applied via Tailwind-style class names.
+   ════════════════════════════════════════ */
+.font-playfair {
+  font-family: "Playfair Display", serif;
+}
+.font-poppins {
+  font-family: "Poppins", sans-serif;
+}
+.font-caveat {
+  font-family: "Caveat", cursive;
+}
+
+/* ════════════════════════════════════════
+   BODY BASE STYLES
+   Dark background + repeating botanical
+   SVG patterns (roses, vines, diamonds).
+   ════════════════════════════════════════ */
+body {
+  background-color: #0e0608;
+  background-image:
+    radial-gradient(
+      ellipse 90% 70% at 50% 50%,
+      transparent 30%,
+      rgba(5, 1, 2, 0.72) 100%
+    ),
+    radial-gradient(
+      ellipse 55% 45% at 50% 45%,
+      rgba(100, 40, 10, 0.18) 0,
+      transparent 65%
+    ),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280' viewBox='0 0 280 280'%3E%3Cdefs%3E%3CradialGradient id='petGrad' cx='50%25' cy='50%25' r='50%25'%3E%3Cstop offset='025' stop-color='%23c8983a' stop-opacity='.22'/%3E%3Cstop offset='100%25' stop-color='%23c8983a' stop-opacity='0'/%3E%3C/radialGradient%3E%3Cfilter id='blur1'%3E%3CfeGaussianBlur stdDeviation='.4'/%3E%3C/filter%3E%3C/defs%3E%3Cg fill='none' stroke='%23c8983a' stroke-opacity='.13' filter='url(%23blur1)'%3E%3C!-- ─── CENTRE ROSE ─────────────────── --%3E%3Cellipse cx='140' cy='140' rx='28' ry='28' stroke-width='.8'/%3E%3Cellipse cx='140' cy='140' rx='20' ry='20' stroke-width='.6'/%3E%3Cellipse cx='140' cy='140' rx='11' ry='11' stroke-width='.5'/%3E%3C!-- centre petals --%3E%3Cpath d='M140,112 C130,118 126,128 130,136 C134,144 146,144 150,136 C154,128 150,118 140,112Z' stroke-width='.7'/%3E%3Cpath d='M140,168 C130,162 126,152 130,144 C134,136 146,136 150,144 C154,152 150,162 140,168Z' stroke-width='.7'/%3E%3Cpath d='M112,140 C118,130 128,126 136,130 C144,134 144,146 136,150 C128,154 118,150 112,140Z' stroke-width='.7'/%3E%3Cpath d='M168,140 C162,130 152,126 144,130 C136,134 136,146 144,150 C152,154 162,150 168,140Z' stroke-width='.7'/%3E%3C!-- diagonal petals --%3E%3Cpath d='M120,120 C116,110 122,100 130,100 C138,100 142,110 138,118 C134,126 124,126 120,120Z' stroke-width='.7'/%3E%3Cpath d='M160,120 C164,110 158,100 150,100 C142,100 138,110 142,118 C146,126 156,126 160,120Z' stroke-width='.7'/%3E%3Cpath d='M120,160 C116,170 122,180 130,180 C138,180 142,170 138,162 C134,154 124,154 120,160Z' stroke-width='.7'/%3E%3Cpath d='M160,160 C164,170 158,180 150,180 C142,180 138,170 142,162 C146,154 156,154 160,160Z' stroke-width='.7'/%3E%3C!-- ─── FOUR CORNER BUDS ───────────── --%3E%3C!-- top-left bud --%3E%3Cellipse cx='35' cy='35' rx='14' ry='14' stroke-width='.6'/%3E%3Cellipse cx='35' cy='35' rx='8' ry='8' stroke-width='.5'/%3E%3Cpath d='M35,21 C29,24 27,30 29,34 C31,38 39,38 41,34 C43,30 41,24 35,21Z' stroke-width='.6'/%3E%3Cpath d='M35,49 C29,46 27,40 29,36 C31,32 39,32 41,36 C43,40 41,46 35,49Z' stroke-width='.6'/%3E%3Cpath d='M21,35 C24,29 30,27 34,29 C38,31 38,39 34,41 C30,43 24,41 21,35Z' stroke-width='.6'/%3E%3Cpath d='M49,35 C46,29 40,27 36,29 C32,31 32,39 36,41 C40,43 46,41 49,35Z' stroke-width='.6'/%3E%3C!-- top-right bud --%3E%3Cellipse cx='245' cy='35' rx='14' ry='14' stroke-width='.6'/%3E%3Cellipse cx='245' cy='35' rx='8' ry='8' stroke-width='.5'/%3E%3Cpath d='M245,21 C239,24 237,30 239,34 C241,38 249,38 251,34 C253,30 251,24 245,21Z' stroke-width='.6'/%3E%3Cpath d='M245,49 C239,46 237,40 239,36 C241,32 249,32 251,36 C253,40 251,46 245,49Z' stroke-width='.6'/%3E%3Cpath d='M231,35 C234,29 240,27 244,29 C248,31 248,39 244,41 C240,43 234,41 231,35Z' stroke-width='.6'/%3E%3Cpath d='M259,35 C256,29 250,27 246,29 C242,31 242,39 246,41 C250,43 256,41 259,35Z' stroke-width='.6'/%3E%3C!-- bottom-left bud --%3E%3Cellipse cx='35' cy='245' rx='14' ry='14' stroke-width='.6'/%3E%3Cellipse cx='35' cy='245' rx='8' ry='8' stroke-width='.5'/%3E%3Cpath d='M35,231 C29,234 27,240 29,244 C31,248 39,248 41,244 C43,240 41,234 35,231Z' stroke-width='.6'/%3E%3Cpath d='M35,259 C29,256 27,250 29,246 C31,242 39,242 41,246 C43,250 41,256 35,259Z' stroke-width='.6'/%3E%3Cpath d='M21,245 C24,239 30,237 34,239 C38,241 38,249 34,251 C30,253 24,251 21,245Z' stroke-width='.6'/%3E%3Cpath d='M49,245 C46,239 40,237 36,239 C32,241 32,249 36,251 C40,253 46,251 49,245Z' stroke-width='.6'/%3E%3C!-- bottom-right bud --%3E%3Cellipse cx='245' cy='245' rx='14' ry='14' stroke-width='.6'/%3E%3Cellipse cx='245' cy='245' rx='8' ry='8' stroke-width='.5'/%3E%3Cpath d='M245,231 C239,234 237,240 239,244 C241,248 249,248 251,244 C253,240 251,234 245,231Z' stroke-width='.6'/%3E%3Cpath d='M245,259 C239,256 237,250 239,246 C241,242 249,242 251,246 C253,250 251,256 245,259Z' stroke-width='.6'/%3E%3Cpath d='M231,245 C234,239 240,237 244,239 C248,241 248,249 244,251 C240,253 234,251 231,245Z' stroke-width='.6'/%3E%3Cpath d='M259,245 C256,239 250,237 246,239 C242,241 242,249 246,251 C250,253 256,251 259,245Z' stroke-width='.6'/%3E%3C!-- ─── VINE TENDRILS ──────────────── --%3E%3C!-- top --%3E%3Cpath d='M140,112 C138,95 136,82 128,70 C120,58 108,54 100,50' stroke-width='.8'/%3E%3Cpath d='M140,112 C142,95 144,82 152,70 C160,58 172,54 180,50' stroke-width='.8'/%3E%3C!-- bottom --%3E%3Cpath d='M140,168 C138,185 136,198 128,210 C120,222 108,226 100,230' stroke-width='.8'/%3E%3Cpath d='M140,168 C142,185 144,198 152,210 C160,222 172,226 180,230' stroke-width='.8'/%3E%3C!-- left --%3E%3Cpath d='M112,140 C95,138 82,136 70,128 C58,120 54,108 50,100' stroke-width='.8'/%3E%3Cpath d='M112,140 C95,142 82,144 70,152 C58,160 54,172 50,180' stroke-width='.8'/%3E%3C!-- right --%3E%3Cpath d='M168,140 C185,138 198,136 210,128 C222,120 226,108 230,100' stroke-width='.8'/%3E%3Cpath d='M168,140 C185,142 198,144 210,152 C222,160 226,172 230,180' stroke-width='.8'/%3E%3C!-- ─── LEAF CLUSTERS ON VINES ─────── --%3E%3C!-- top-left vine leaves --%3E%3Cpath d='M128,88 C122,82 118,86 120,92 C122,96 128,96 128,88Z' stroke-width='.6'/%3E%3Cpath d='M120,79 C126,75 130,79 128,85 C126,89 120,87 120,79Z' stroke-width='.6'/%3E%3C!-- top-right vine leaves --%3E%3Cpath d='M152,88 C158,82 162,86 160,92 C158,96 152,96 152,88Z' stroke-width='.6'/%3E%3Cpath d='M160,79 C154,75 150,79 152,85 C154,89 160,87 160,79Z' stroke-width='.6'/%3E%3C!-- bottom-left --%3E%3Cpath d='M128,192 C122,198 118,194 120,188 C122,184 128,184 128,192Z' stroke-width='.6'/%3E%3Cpath d='M120,201 C126,205 130,201 128,195 C126,191 120,193 120,201Z' stroke-width='.6'/%3E%3C!-- bottom-right --%3E%3Cpath d='M152,192 C158,198 162,194 160,188 C158,184 152,184 152,192Z' stroke-width='.6'/%3E%3Cpath d='M160,201 C154,205 150,201 152,195 C154,191 160,193 160,201Z' stroke-width='.6'/%3E%3C!-- left-top --%3E%3Cpath d='M88,128 C82,122 86,118 92,120 C96,122 96,128 88,128Z' stroke-width='.6'/%3E%3Cpath d='M79,120 C75,126 79,130 85,128 C89,126 87,120 79,120Z' stroke-width='.6'/%3E%3C!-- left-bottom --%3E%3Cpath d='M88,152 C82,158 86,162 92,160 C96,158 96,152 88,152Z' stroke-width='.6'/%3E%3Cpath d='M79,160 C75,154 79,150 85,152 C89,154 87,160 79,160Z' stroke-width='.6'/%3E%3C!-- right-top --%3E%3Cpath d='M192,128 C198,122 194,118 188,120 C184,122 184,128 192,128Z' stroke-width='.6'/%3E%3Cpath d='M201,120 C205,126 201,130 195,128 C191,126 193,120 201,120Z' stroke-width='.6'/%3E%3C!-- right-bottom --%3E%3Cpath d='M192,152 C198,158 194,162 188,160 C184,158 184,152 192,152Z' stroke-width='.6'/%3E%3Cpath d='M201,160 C205,154 201,150 195,152 C191,154 193,160 201,160Z' stroke-width='.6'/%3E%3C!-- ─── DECORATIVE DIAMOND FRAME ───── --%3E%3Cpath d='M140,50 L230,140 L140,230 L50,140Z' stroke-width='.5' stroke-dasharray='3,5'/%3E%3Cpath d='M140,60 L220,140 L140,220 L60,140Z' stroke-width='.4' stroke-dasharray='2,6'/%3E%3C!-- ─── CORNER SWIRLS ──────────────── --%3E%3Cpath d='M0,0 C10,5 18,8 20,18 C22,26 16,32 10,28 C4,24 6,16 14,15 C18,14 22,18 20,24' stroke-width='.7'/%3E%3Cpath d='M280,0 C270,5 262,8 260,18 C258,26 264,32 270,28 C276,24 274,16 266,15 C262,14 258,18 260,24' stroke-width='.7'/%3E%3Cpath d='M0,280 C10,275 18,272 20,262 C22,254 16,248 10,252 C4,256 6,264 14,265 C18,266 22,262 20,256' stroke-width='.7'/%3E%3Cpath d='M280,280 C270,275 262,272 260,262 C258,254 264,248 270,252 C276,256 274,264 266,265 C262,266 258,262 260,256' stroke-width='.7'/%3E%3C!-- ─── MID-EDGE SMALL FLOWERS ─────── --%3E%3Cellipse cx='140' cy='14' rx='7' ry='7' stroke-width='.5'/%3E%3Cellipse cx='140' cy='266' rx='7' ry='7' stroke-width='.5'/%3E%3Cellipse cx='14' cy='140' rx='7' ry='7' stroke-width='.5'/%3E%3Cellipse cx='266' cy='140' rx='7' ry='7' stroke-width='.5'/%3E%3Cpath d='M140,7 C137,10 137,14 140,14 C143,14 143,10 140,7Z' stroke-width='.5'/%3E%3Cpath d='M140,21 C137,18 137,14 140,14 C143,14 143,18 140,21Z' stroke-width='.5'/%3E%3Cpath d='M133,14 C136,11 140,11 140,14 C140,17 136,17 133,14Z' stroke-width='.5'/%3E%3Cpath d='M147,14 C144,11 140,11 140,14 C140,17 144,17 147,14Z' stroke-width='.5'/%3E%3C!-- dots / stamens --%3E%3Ccircle cx='140' cy='140' r='2.5' stroke-width='.8'/%3E%3Ccircle cx='35' cy='35' r='1.5' stroke-width='.7'/%3E%3Ccircle cx='245' cy='35' r='1.5' stroke-width='.7'/%3E%3Ccircle cx='35' cy='245' r='1.5' stroke-width='.7'/%3E%3Ccircle cx='245' cy='245' r='1.5' stroke-width='.7'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%23d4a853' stroke-opacity='.055'%3E%3C!-- small centre bloom --%3E%3Ccircle cx='70' cy='70' r='18' stroke-width='.5'/%3E%3Ccircle cx='70' cy='70' r='10' stroke-width='.4'/%3E%3Cpath d='M70,52 C65,57 64,63 67,68 C70,73 73,73 76,68 C79,63 78,57 70,52Z' stroke-width='.55'/%3E%3Cpath d='M70,88 C65,83 64,77 67,72 C70,67 73,67 76,72 C79,77 78,83 70,88Z' stroke-width='.55'/%3E%3Cpath d='M52,70 C57,65 63,64 68,67 C73,70 73,73 68,76 C63,79 57,78 52,70Z' stroke-width='.55'/%3E%3Cpath d='M88,70 C83,65 77,64 72,67 C67,70 67,73 72,76 C77,79 83,78 88,70Z' stroke-width='.55'/%3E%3C!-- diagonal tendrils --%3E%3Cpath d='M56,56 C52,46 44,42 36,38' stroke-width='.6'/%3E%3Cpath d='M56,56 C46,52 42,44 38,36' stroke-width='.6'/%3E%3Cpath d='M84,56 C88,46 96,42 104,38' stroke-width='.6'/%3E%3Cpath d='M84,56 C94,52 98,44 102,36' stroke-width='.6'/%3E%3Cpath d='M56,84 C52,94 44,98 36,102' stroke-width='.6'/%3E%3Cpath d='M56,84 C46,88 42,96 38,104' stroke-width='.6'/%3E%3Cpath d='M84,84 C88,94 96,98 104,102' stroke-width='.6'/%3E%3Cpath d='M84,84 C94,88 98,96 102,104' stroke-width='.6'/%3E%3C!-- tiny leaves --%3E%3Cpath d='M46,46 C43,42 46,39 49,42 C51,45 49,48 46,46Z' stroke-width='.5'/%3E%3Cpath d='M94,46 C97,42 94,39 91,42 C89,45 91,48 94,46Z' stroke-width='.5'/%3E%3Cpath d='M46,94 C43,98 46,101 49,98 C51,95 49,92 46,94Z' stroke-width='.5'/%3E%3Cpath d='M94,94 C97,98 94,101 91,98 C89,95 91,92 94,94Z' stroke-width='.5'/%3E%3C!-- edge buds --%3E%3Ccircle cx='70' cy='4' r='4' stroke-width='.45'/%3E%3Ccircle cx='70' cy='136' r='4' stroke-width='.45'/%3E%3Ccircle cx='4' cy='70' r='4' stroke-width='.45'/%3E%3Ccircle cx='136' cy='70' r='4' stroke-width='.45'/%3E%3Ccircle cx='0' cy='0' r='4' stroke-width='.45'/%3E%3Ccircle cx='140' cy='0' r='4' stroke-width='.45'/%3E%3Ccircle cx='0' cy='140' r='4' stroke-width='.45'/%3E%3Ccircle cx='140' cy='140' r='4' stroke-width='.45'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:
+    100% 100%,
+    100% 100%,
+    280px 280px,
+    140px 140px;
+  background-position:
+    center center,
+    center center,
+    0 0,
+    70px 70px;
+  background-repeat: no-repeat, no-repeat, repeat, repeat;
+  color: #f5f5f5;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/* ════ BODY SHIMMER: Pulsing gold radial glow overlay ════ */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 60% 50% at 50% 50%,
+    rgba(212, 168, 83, 0.055) 0,
+    transparent 70%
+  );
+  pointer-events: none;
+  z-index: 0;
+  animation: floralShimmer 8s ease-in-out infinite;
+}
+@keyframes floralShimmer {
+  0,
+  100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* ════════════════════════════════════════
+   GRAIN OVERLAY
+   Film-noise SVG texture fixed over viewport.
+   ════════════════════════════════════════ */
+.grain-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.035;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translateZ(0);
+}
+
+/* ════════════════════════════════════════
+   CUSTOM CURSOR
+   Gold dot + larger ring that follow mouse.
+   Hidden on touch devices (hover:none).
+   ════════════════════════════════════════ */
+#custom-cursor-dot {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background-color: #d4a853;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 10000;
+  left: 0;
+  top: 0;
+  will-change: transform;
+}
+#custom-cursor-ring {
+  position: fixed;
+  width: 35px;
+  height: 35px;
+  border: 1px solid rgba(212, 168, 83, 0.4);
+  border-radius: 50%;
+  pointer-events: none;
+  transition: transform 0.12s cubic-bezier(0.2,1,0.2,1), width 0.3s ease, height 0.3s ease, border-color 0.3s ease;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  will-change: transform;
+}
+@media (hover: none) {
+  #custom-cursor-dot,
+  #custom-cursor-ring {
+    display: none !important;
+  }
+}
+
+/* ════════════════════════════════════════
+   ENVELOPE: Outer wrapper with perspective
+   for 3D flap-open effect.
+   ════════════════════════════════════════ */
+.envelope-container {
+  perspective: 1200px;
+  filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.7));
+}
+
+/* ════ ENVELOPE BOX: Dark mahogany body with gold border ════ */
+.envelope {
+  position: relative;
+  width: 410px;
+  height: 288px;
+  background: linear-gradient(
+    160deg,
+    #2e1205 0,
+    #3d1a07 30%,
+    #2a0f04 60%,
+    #381608 100%
+  );
+  border-radius: 8px;
+  box-shadow:
+    0 0 0 2px #c8901e,
+    0 0 0 5px rgba(180, 120, 20, 0.3),
+    0 0 0 7px rgba(212, 168, 83, 0.12),
+    0 8px 30px rgba(0, 0, 0, 0.6),
+    0 20px 60px rgba(0, 0, 0, 0.75),
+    inset 0 0 80px rgba(212, 140, 30, 0.05);
+  transform-style: preserve-3d;
+  transition: transform 0.5s ease;
+  animation: envelopeFloat 3.5s ease-in-out infinite;
+  overflow: visible;
+  will-change: transform;
+}
+@keyframes envelopeFloat {
+  0,
+  100% {
+    transform: translateY(0) rotateX(1deg);
+  }
+  50% {
+    transform: translateY(-10px) rotateX(1deg);
+  }
+}
+@media (max-width: 480px) {
+  .envelope {
+    width: 310px;
+    height: 218px;
+  }
+}
+
+/* ════════════════════════════════════════
+   ENVELOPE FLAP
+   Triangle-shaped gold lid that rotates
+   rotateX(-180deg) on .open to reveal card.
+   ════════════════════════════════════════ */
+.envelope-flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    170deg,
+    #f5c030 0,
+    #d4940a 20%,
+    #c8880e 40%,
+    #d9a020 60%,
+    #e8b830 80%,
+    #f0c840 100%
+  );
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 44%,
+    90% 51%,
+    80% 59%,
+    70% 67%,
+    62% 76%,
+    56% 82%,
+    50% 86%,
+    44% 82%,
+    38% 76%,
+    30% 67%,
+    20% 59%,
+    10% 51%,
+    0 44%
+  );
+  transform-origin: top center;
+  transition: transform 0.85s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 3;
+  backface-visibility: hidden;
+  box-shadow: inset 0 -4px 20px rgba(120, 60, 0, 0.25);
+}
+.envelope-flap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='rgba(70,30,5,.38)' stroke-width='0.9'%3E%3Cpath d='M0,40 C8,32 16,28 24,32 C32,36 36,44 44,44 C52,44 60,36 68,32 C76,28 80,30 80,30' stroke-linecap='round' stroke-width='1.1'/%3E%3Cpath d='M0,50 C8,42 16,38 24,42 C32,46 36,54 44,54 C52,54 60,46 68,42 C76,38 80,40 80,40' stroke-linecap='round' stroke-width='.9'/%3E%3Cpath d='M0,60 C8,52 16,48 24,52 C32,56 36,64 44,64 C52,64 60,56 68,52 C76,48 80,50 80,50' stroke-linecap='round' stroke-width='.75'/%3E%3Cpath d='M0,20 C8,12 16,8 24,12 C32,16 36,24 44,24 C52,24 60,16 68,12 C76,8 80,10 80,10' stroke-linecap='round' stroke-width='.95'/%3E%3Cpath d='M0,10 C8,2 16,-2 24,2 C32,6 36,14 44,14 C52,14 60,6 68,2 C76,-2 80,0 80,0' stroke-linecap='round' stroke-width='.8'/%3E%3Cpath d='M0,70 C8,62 16,58 24,62 C32,66 36,74 44,74 C52,74 60,66 68,62 C76,58 80,60 80,60' stroke-linecap='round' stroke-width='.7'/%3E%3Cpath d='M0,80 C8,72 16,68 24,72 C32,76 36,80 44,80' stroke-linecap='round' stroke-width='.65'/%3E%3Ccircle cx='24' cy='32' r='5' stroke-width='.7'/%3E%3Ccircle cx='44' cy='44' r='5' stroke-width='.7'/%3E%3Ccircle cx='64' cy='32' r='5' stroke-width='.7'/%3E%3Ccircle cx='24' cy='12' r='4' stroke-width='.65'/%3E%3Ccircle cx='44' cy='24' r='4' stroke-width='.65'/%3E%3Ccircle cx='64' cy='12' r='4' stroke-width='.65'/%3E%3Ccircle cx='24' cy='52' r='4' stroke-width='.6'/%3E%3Ccircle cx='44' cy='64' r='4' stroke-width='.6'/%3E%3Ccircle cx='64' cy='52' r='4' stroke-width='.6'/%3E%3Cpath d='M24,27 C21,23 22,19 25,20 C28,21 28,25 26,27 C24,29 22,28 24,27Z' stroke-width='.6'/%3E%3Cpath d='M44,39 C41,35 42,31 45,32 C48,33 48,37 46,39 C44,41 42,40 44,39Z' stroke-width='.6'/%3E%3Cpath d='M64,27 C67,23 66,19 63,20 C60,21 60,25 62,27 C64,29 66,28 64,27Z' stroke-width='.6'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 80px;
+  opacity: 0.9;
+}
+.envelope-flap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 220, 0.3) 0,
+    rgba(255, 255, 180, 0.12) 30%,
+    transparent 55%,
+    rgba(120, 60, 0, 0.12) 100%
+  );
+}
+
+/* ════ FLAP OPEN STATE: Rotated flat/hidden behind envelope ════ */
+.envelope-flap.open {
+  transform: rotateX(-180deg);
+  z-index: 1;
+}
+
+/* ════ ENVELOPE POCKET: Lower-half decorative panel ════ */
+.envelope-pocket {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    8deg,
+    #7a3c06 0,
+    #9a5010 20%,
+    #b86818 45%,
+    #9a4e0c 70%,
+    #7a3c06 100%
+  );
+  clip-path: polygon(
+    0 100%,
+    100% 100%,
+    100% 53%,
+    93% 47%,
+    84% 42%,
+    72% 38%,
+    60% 35%,
+    50% 34%,
+    40% 35%,
+    28% 38%,
+    16% 42%,
+    7% 47%,
+    0 53%
+  );
+  z-index: 2;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+.envelope-pocket::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='70' height='70' viewBox='0 0 70 70'%3E%3Cg fill='none' stroke='rgba(80,38,8,.44)' stroke-width='0.88'%3E%3Ccircle cx='35' cy='35' r='20' stroke-width='.72'/%3E%3Ccircle cx='35' cy='35' r='12' stroke-width='.65'/%3E%3Ccircle cx='35' cy='35' r='6' stroke-width='.58'/%3E%3Ccircle cx='35' cy='35' r='2.5' stroke-width='.52'/%3E%3Cpath d='M35,15 C29,17 26,23 28,29 C30,35 35,36 38,32 C42,27 40,17 35,15Z' stroke-width='.82'/%3E%3Cpath d='M35,55 C29,53 26,47 28,41 C30,35 35,34 38,38 C42,43 40,53 35,55Z' stroke-width='.82'/%3E%3Cpath d='M15,35 C17,29 23,26 29,28 C35,30 36,35 32,38 C27,42 17,40 15,35Z' stroke-width='.82'/%3E%3Cpath d='M55,35 C53,29 47,26 41,28 C35,30 34,35 38,38 C43,42 53,40 55,35Z' stroke-width='.82'/%3E%3Cpath d='M21,21 C18,16 20,11 25,12 C29,13 30,18 27,22 C24,25 21,22 21,21Z' stroke-width='.72'/%3E%3Cpath d='M49,21 C52,16 50,11 45,12 C41,13 40,18 43,22 C46,25 49,22 49,21Z' stroke-width='.72'/%3E%3Cpath d='M21,49 C18,54 20,59 25,58 C29,57 30,52 27,48 C24,45 21,48 21,49Z' stroke-width='.72'/%3E%3Cpath d='M49,49 C52,54 50,59 45,58 C41,57 40,52 43,48 C46,45 49,48 49,49Z' stroke-width='.72'/%3E%3Cpath d='M35,15 C33,8 31,3 28,0 M35,15 C37,8 39,3 42,0' stroke-width='.65'/%3E%3Cpath d='M35,55 C33,62 31,67 28,70 M35,55 C37,62 39,67 42,70' stroke-width='.65'/%3E%3Cpath d='M15,35 C8,33 3,31 0,28 M15,35 C8,37 3,39 0,42' stroke-width='.65'/%3E%3Cpath d='M55,35 C62,33 67,31 70,28 M55,35 C62,37 67,39 70,42' stroke-width='.65'/%3E%3Cpath d='M28,4 C26,0 22,0 21,4 C20,8 24,10 26,8 C28,6 28,4 28,4Z' stroke-width='.6'/%3E%3Cpath d='M42,4 C44,0 48,0 49,4 C50,8 46,10 44,8 C42,6 42,4 42,4Z' stroke-width='.6'/%3E%3Cpath d='M28,66 C26,70 22,70 21,66 C20,62 24,60 26,62 C28,64 28,66 28,66Z' stroke-width='.6'/%3E%3Cpath d='M42,66 C44,70 48,70 49,66 C50,62 46,60 44,62 C42,64 42,66 42,66Z' stroke-width='.6'/%3E%3Cpath d='M4,28 C0,26 0,22 4,21 C8,20 10,24 8,26 C6,28 4,28 4,28Z' stroke-width='.6'/%3E%3Cpath d='M4,42 C0,44 0,48 4,49 C8,50 10,46 8,44 C6,42 4,42 4,42Z' stroke-width='.6'/%3E%3Cpath d='M66,28 C70,26 70,22 66,21 C62,20 60,24 62,26 C64,28 66,28 66,28Z' stroke-width='.6'/%3E%3Cpath d='M66,42 C70,44 70,48 66,49 C62,50 60,46 62,44 C64,42 66,42 66,42Z' stroke-width='.6'/%3E%3Cellipse cx='0' cy='0' rx='10' ry='10' stroke-width='.5'/%3E%3Cellipse cx='70' cy='0' rx='10' ry='10' stroke-width='.5'/%3E%3Cellipse cx='0' cy='70' rx='10' ry='10' stroke-width='.5'/%3E%3Cellipse cx='70' cy='70' rx='10' ry='10' stroke-width='.5'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 70px 70px;
+  opacity: 0.92;
+}
+.envelope-pocket::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.12) 0,
+    transparent 50%,
+    rgba(255, 255, 255, 0.1) 100%
+  );
+}
+
+/* ════ CENTER RIBBON: Thin vertical gold line on front ════ */
+.envelope-ribbon-v {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 3px;
+  background: linear-gradient(
+    180deg,
+    transparent 0,
+    rgba(212, 168, 40, 0.5) 10%,
+    rgba(212, 168, 40, 0.7) 50%,
+    rgba(212, 168, 40, 0.5) 90%,
+    transparent 100%
+  );
+  z-index: 4;
+}
+.envelope-ribbon-v::before {
+  content: none;
+}
+.envelope-ribbon-v::after {
+  content: none;
+}
+
+/* ════════════════════════════════════════
+   ENVELOPE CARD
+   Cream card inside the envelope.
+   .reveal → slides up & scales to show greeting.
+   ════════════════════════════════════════ */
+.envelope-card {
+  position: absolute;
+  bottom: 10px;
+  left: 5%;
+  width: 90%;
+  height: 85%;
+  background: linear-gradient(160deg, #fffef8 0, #faf6ec 100%);
+  border: 1px solid rgba(212, 168, 83, 0.3);
+  box-shadow:
+    inset 0 0 20px rgba(212, 168, 83, 0.06),
+    0 2px 10px rgba(0, 0, 0, 0.12);
+  z-index: 1;
+  transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateY(0);
+  border-radius: 6px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.envelope-card.reveal {
+  transform: translateY(-178px) scale(1.05);
+  z-index: 6;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.65);
+}
+@media (max-width: 480px) {
+  .envelope-card.reveal {
+    transform: translateY(-135px) scale(1.05);
+  }
+}
+
+/* ════════════════════════════════════════
+   WAX SEAL
+   Clickable element over the envelope flap.
+   .split → shrinks + fades when clicked.
+   ════════════════════════════════════════ */
+.wax-seal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 130px;
+  height: 212px;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: transparent;
+  font-size: 0;
+  z-index: 6;
+  cursor: pointer;
+  transition:
+    transform 0.55s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.55s ease;
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.5))
+    drop-shadow(0 2px 8px rgba(0, 0, 0, 0.3));
+}
+.wax-seal:hover {
+  transform: translate(-50%, -50%) scale(1.07);
+  filter: drop-shadow(0 12px 28px rgba(180, 120, 0, 0.4))
+    drop-shadow(0 3px 8px rgba(0, 0, 0, 0.3));
+}
+.wax-seal.split {
+  transform: translate(-50%, -50%) scale(0.05) rotate(30deg);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ════ GOLD PARTICLE: Burst effect when seal is broken ════ */
+.gold-particle {
+  position: absolute;
+  background: radial-gradient(
+    circle,
+    rgba(212, 168, 83, 0.8) 0,
+    rgba(212, 168, 83, 0) 70%
+  );
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* ════════════════════════════════════════
+   ROSE PETAL
+   Falling petal animation on envelope open.
+   ════════════════════════════════════════ */
+.rose-petal {
+  position: fixed;
+  top: -20px;
+  width: 14px;
+  height: 18px;
+  background: radial-gradient(ellipse at center, #ff758f 0, #d90429 100%);
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  pointer-events: none;
+  z-index: 1000;
+  opacity: 0.8;
+  animation: fallPetal 5s linear forwards;
+}
+@keyframes fallPetal {
+  0 {
+    transform: translateY(0) rotate(0deg) translateX(0);
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg) translateX(120px);
+  }
+}
+@keyframes floatParticle {
+  0 {
+    transform: translateY(100%) translateX(0) scale(1);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.8;
+  }
+  90% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-100%) translateX(80px) scale(0.6);
+    opacity: 0;
+  }
+}
+
+/* ════ WOODEN PEG: Decorative top pin on gallery photos ════ */
+.wooden-peg {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 10px;
+  height: 22px;
+  background: linear-gradient(to right, #a0522d 0, #8b4513 100%);
+  border-radius: 1px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  z-index: 10;
+}
+.wooden-peg::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 2px;
+  width: 6px;
+  height: 3px;
+  background: #5c2d12;
+  border-radius: 1px;
+}
+
+/* ════════════════════════════════════════
+   VINYL RECORD PLAYER
+   .vinyl-grooves  – concentric groove rings
+   .vinyl-reflection – conic light sheen
+   .vinyl-spinning  – rotation animation
+   .tonearm         – rotates into play position
+   ════════════════════════════════════════ */
+.vinyl-grooves {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: repeating-radial-gradient(
+    circle,
+    #151515 0,
+    #151515 2px,
+    #1e1e1e 3px,
+    #151515 4px
+  );
+  opacity: 0.9;
+}
+.vinyl-reflection {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0,
+    rgba(255, 255, 255, 0.04) 15%,
+    transparent 30%,
+    transparent 50%,
+    rgba(255, 255, 255, 0.04) 65%,
+    transparent 80%,
+    transparent 100%
+  );
+  opacity: 0.5;
+  pointer-events: none;
+}
+.vinyl-spinning {
+  animation: rotateVinyl 3s linear infinite;
+}
+.vinyl-paused {
+  animation-play-state: paused;
+}
+@keyframes rotateVinyl {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.tonearm {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 140px;
+  height: 80px;
+  transform-origin: 125px 25px;
+  transform: rotate(-15deg);
+  transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+  z-index: 20;
+}
+.tonearm.playing {
+  transform: rotate(18deg);
+}
+
+/* ════ EQ BARS: Bouncing equalizer indicator on now-playing ════ */
+.eq-bar {
+  width: 3px;
+  height: 12px;
+  background-color: #d4a853;
+  animation: eqBounce 1s ease-in-out infinite alternate;
+  transform-origin: bottom;
+}
+.eq-bar-1 {
+  animation-delay: 0.1s;
+}
+.eq-bar-2 {
+  animation-delay: 0.3s;
+}
+.eq-bar-3 {
+  animation-delay: 0.5s;
+}
+@keyframes eqBounce {
+  0 {
+    transform: scaleY(0.2);
+  }
+  100% {
+    transform: scaleY(1);
+  }
+}
+
+/* ════════════════════════════════════════
+   SCROLL REVEAL
+   Elements start invisible + shifted down.
+   JS adds .visible to trigger fade-in.
+   ════════════════════════════════════════ */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s cubic-bezier(0.2, 1, 0.2, 1);
+}
+.scroll-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ════ ABOUT PHOTO: 3D preserve for bouquet canvas tilt effect ════ */
+#about-photo {
+  transform-style: preserve-3d;
+  cursor: pointer;
+}
+
+/* ════ BOUQUET SVG: GPU-composited, no transition (JS animates) ════ */
+#bouquet-svg {
+  transform-style: preserve-3d;
+  will-change: transform;
+  transform-origin: 50% 80%;
+  transition: none;
+}
+
+/* ════════════════════════════════════════
+   ROSE GLOW ANIMATIONS
+   Three variants for crimson / pink / gold roses.
+   ════════════════════════════════════════ */
+/* ════ ROSE GLOW: Opacity pulse — ringan, tidak pakai SVG filter runtime ════ */
+@keyframes rosePulse {
+  0%, 100% { opacity: 0.82; }
+  50%       { opacity: 1;    }
+}
+@keyframes rosePulsePink {
+  0%, 100% { opacity: 0.78; }
+  50%       { opacity: 1;    }
+}
+@keyframes rosePulseGold {
+  0%, 100% { opacity: 0.80; }
+  50%       { opacity: 1;    }
+}
+#rose-crimson  { animation: rosePulse     4s   ease-in-out infinite;       }
+#rose-pink     { animation: rosePulsePink 4.5s ease-in-out infinite 0.5s;  }
+#rose-champagne{ animation: rosePulseGold 3.8s ease-in-out infinite 1s;    }
+
+/* ════ SPARKLE TWINKLE: Ambient star twinkle on bouquet ════ */
+@keyframes sparkleTwinkle {
+  0,
+  100% {
+    opacity: 0.2;
+    transform: scale(0.7);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.2);
+  }
+}
+.ambient-sparkles circle {
+  animation: sparkleTwinkle 2.2s ease-in-out infinite;
+}
+.ambient-sparkles circle:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.ambient-sparkles circle:nth-child(3) {
+  animation-delay: 0.8s;
+}
+.ambient-sparkles circle:nth-child(4) {
+  animation-delay: 1.2s;
+}
+.ambient-sparkles circle:nth-child(5) {
+  animation-delay: 1.6s;
+}
+.ambient-sparkles circle:nth-child(6) {
+  animation-delay: 0.6s;
+}
+.ambient-sparkles circle:nth-child(7) {
+  animation-delay: 1.8s;
+}
+.ambient-sparkles circle:nth-child(8) {
+  animation-delay: 0.2s;
+}
+#bouquet-hint {
+  transition: opacity 0.5s;
+}
+#about-photo:hover #bouquet-hint,
+#about-photo:active #bouquet-hint {
+  opacity: 0 !important;
+}
+
+/* ════ ENVELOPE SCREEN PATTERN: Batik-style botanical repeat ════ */
+#envelope-screen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='rgba(70,35,8,.14)' stroke-width='.7'%3E%3Cellipse cx='100' cy='50' rx='30' ry='46'/%3E%3Cellipse cx='100' cy='150' rx='30' ry='46'/%3E%3Cellipse cx='50' cy='100' rx='46' ry='30'/%3E%3Cellipse cx='150' cy='100' rx='46' ry='30'/%3E%3Ccircle cx='100' cy='100' r='16' stroke-width='.6'/%3E%3Ccircle cx='100' cy='100' r='8' stroke-width='.5'/%3E%3Ccircle cx='100' cy='100' r='4' stroke-width='.45'/%3E%3Cellipse cx='100' cy='50' rx='12' ry='20' stroke='rgba(70,35,8,.10)'/%3E%3Cellipse cx='100' cy='150' rx='12' ry='20' stroke='rgba(70,35,8,.10)'/%3E%3Cellipse cx='50' cy='100' rx='20' ry='12' stroke='rgba(70,35,8,.10)'/%3E%3Cellipse cx='150' cy='100' rx='20' ry='12' stroke='rgba(70,35,8,.10)'/%3E%3Cpath d='M100,8 C94,12 90,20 93,28 C96,34 104,34 107,28 C110,20 106,12 100,8Z' stroke='rgba(70,35,8,.12)'/%3E%3Cpath d='M100,192 C94,188 90,180 93,172 C96,166 104,166 107,172 C110,180 106,188 100,192Z' stroke='rgba(70,35,8,.12)'/%3E%3Cpath d='M8,100 C12,94 20,90 28,93 C34,96 34,104 28,107 C20,110 12,106 8,100Z' stroke='rgba(70,35,8,.12)'/%3E%3Cpath d='M192,100 C188,94 180,90 172,93 C166,96 166,104 172,107 C180,110 188,106 192,100Z' stroke='rgba(70,35,8,.12)'/%3E%3Cpath d='M100,0 L200,100 L100,200 L0,100 Z' stroke-width='.3' stroke-dasharray='3,12' stroke='rgba(70,35,8,.08)'/%3E%3Ccircle cx='0' cy='0' r='20' stroke-width='.4' stroke='rgba(70,35,8,.10)'/%3E%3Ccircle cx='200' cy='0' r='20' stroke-width='.4' stroke='rgba(70,35,8,.10)'/%3E%3Ccircle cx='0' cy='200' r='20' stroke-width='.4' stroke='rgba(70,35,8,.10)'/%3E%3Ccircle cx='200' cy='200' r='20' stroke-width='.4' stroke='rgba(70,35,8,.10)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 200px 200px;
+  background-repeat: repeat;
+  background-position: 0 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 1;
+}
+
+/* ════ ENVELOPE TEXTURE OVERLAY: Rose mandala background pattern ════ */
+.envelope::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='rgba(90,45,10,.42)' stroke-width='0.85'%3E%3Ccircle cx='60' cy='60' r='26' stroke-width='.72'/%3E%3Ccircle cx='60' cy='60' r='18' stroke-width='.62'/%3E%3Ccircle cx='60' cy='60' r='10' stroke-width='.55'/%3E%3Ccircle cx='60' cy='60' r='4' stroke-width='.48'/%3E%3Cellipse cx='60' cy='60' rx='26' ry='13' stroke-width='.65'/%3E%3Cellipse cx='60' cy='60' rx='13' ry='26' stroke-width='.65'/%3E%3Cpath d='M60,34 C54,36 50,42 52,48 C54,54 60,56 64,52 C70,46 68,36 60,34Z' stroke-width='.8'/%3E%3Cpath d='M60,86 C54,84 50,78 52,72 C54,66 60,64 64,68 C70,74 68,84 60,86Z' stroke-width='.8'/%3E%3Cpath d='M34,60 C36,54 42,50 48,52 C54,54 56,60 52,64 C46,70 36,68 34,60Z' stroke-width='.8'/%3E%3Cpath d='M86,60 C84,54 78,50 72,52 C66,54 64,60 68,64 C74,70 84,68 86,60Z' stroke-width='.8'/%3E%3Cpath d='M42,42 C38,36 40,30 46,30 C52,30 54,36 50,40 C46,44 42,44 42,42Z' stroke-width='.72'/%3E%3Cpath d='M78,42 C82,36 80,30 74,30 C68,30 66,36 70,40 C74,44 78,44 78,42Z' stroke-width='.72'/%3E%3Cpath d='M42,78 C38,84 40,90 46,90 C52,90 54,84 50,80 C46,76 42,76 42,78Z' stroke-width='.72'/%3E%3Cpath d='M78,78 C82,84 80,90 74,90 C68,90 66,84 70,80 C74,76 78,76 78,78Z' stroke-width='.72'/%3E%3Cpath d='M60,34 C58,24 54,16 48,8 C42,2 34,0 26,0' stroke-width='.7'/%3E%3Cpath d='M60,34 C62,24 66,16 72,8 C78,2 86,0 94,0' stroke-width='.7'/%3E%3Cpath d='M60,86 C58,96 54,104 48,112 C42,118 34,120 26,120' stroke-width='.7'/%3E%3Cpath d='M60,86 C62,96 66,104 72,112 C78,118 86,120 94,120' stroke-width='.7'/%3E%3Cpath d='M34,60 C24,58 16,54 8,48 C2,42 0,34 0,26' stroke-width='.7'/%3E%3Cpath d='M34,60 C24,62 16,66 8,72 C2,78 0,86 0,94' stroke-width='.7'/%3E%3Cpath d='M86,60 C96,58 104,54 112,48 C118,42 120,34 120,26' stroke-width='.7'/%3E%3Cpath d='M86,60 C96,62 104,66 112,72 C118,78 120,86 120,94' stroke-width='.7'/%3E%3Cpath d='M50,16 C46,12 48,8 52,10 C54,13 52,17 50,16Z' stroke-width='.58'/%3E%3Cpath d='M70,16 C74,12 72,8 68,10 C66,13 68,17 70,16Z' stroke-width='.58'/%3E%3Cpath d='M50,104 C46,108 48,112 52,110 C54,107 52,103 50,104Z' stroke-width='.58'/%3E%3Cpath d='M70,104 C74,108 72,112 68,110 C66,107 68,103 70,104Z' stroke-width='.58'/%3E%3Cpath d='M16,50 C12,46 8,48 10,52 C13,54 17,52 16,50Z' stroke-width='.58'/%3E%3Cpath d='M16,70 C12,74 8,72 10,68 C13,66 17,68 16,70Z' stroke-width='.58'/%3E%3Cpath d='M104,50 C108,46 112,48 110,52 C107,54 103,52 104,50Z' stroke-width='.58'/%3E%3Cpath d='M104,70 C108,74 112,72 110,68 C107,66 103,68 104,70Z' stroke-width='.58'/%3E%3Cellipse cx='0' cy='0' rx='15' ry='15' stroke-width='.52'/%3E%3Cellipse cx='120' cy='0' rx='15' ry='15' stroke-width='.52'/%3E%3Cellipse cx='0' cy='120' rx='15' ry='15' stroke-width='.52'/%3E%3Cellipse cx='120' cy='120' rx='15' ry='15' stroke-width='.52'/%3E%3Ccircle cx='60' cy='0' r='6' stroke-width='.55'/%3E%3Ccircle cx='60' cy='120' r='6' stroke-width='.55'/%3E%3Ccircle cx='0' cy='60' r='6' stroke-width='.55'/%3E%3Ccircle cx='120' cy='60' r='6' stroke-width='.55'/%3E%3Cpath d='M60,0 C57,4 57,8 60,10 C63,8 63,4 60,0Z' stroke-width='.58'/%3E%3Cpath d='M60,120 C57,116 57,112 60,110 C63,112 63,116 60,120Z' stroke-width='.58'/%3E%3Cpath d='M0,60 C4,57 8,57 10,60 C8,63 4,63 0,60Z' stroke-width='.58'/%3E%3Cpath d='M120,60 C116,57 112,57 110,60 C112,63 116,63 120,60Z' stroke-width='.58'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 120px 120px;
+  opacity: 1;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* ════ ENVELOPE INNER BORDER: Gold inset frame + petal tile ════ */
+.envelope::after {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(212, 168, 40, 0.25);
+  box-shadow:
+    inset 0 0 0 3px rgba(212, 168, 40, 0.08),
+    inset 0 0 20px rgba(180, 100, 10, 0.12);
+  z-index: 2;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50' viewBox='0 0 50 50'%3E%3Cg fill='none' stroke='rgba(80,38,8,.22)' stroke-width='0.72'%3E%3Cpath d='M25,2 C19,6 16,12 18,18 C20,24 25,26 28,22 C32,16 30,6 25,2Z'/%3E%3Cpath d='M25,48 C19,44 16,38 18,32 C20,26 25,24 28,28 C32,34 30,44 25,48Z'/%3E%3Cpath d='M2,25 C6,19 12,16 18,18 C24,20 26,25 22,28 C16,32 6,30 2,25Z'/%3E%3Cpath d='M48,25 C44,19 38,16 32,18 C26,20 24,25 28,28 C34,32 44,30 48,25Z'/%3E%3Cpath d='M9,9 C6,4 8,0 12,2 C15,4 15,8 12,11 C10,13 9,10 9,9Z'/%3E%3Cpath d='M41,9 C44,4 42,0 38,2 C35,4 35,8 38,11 C40,13 41,10 41,9Z'/%3E%3Cpath d='M9,41 C6,46 8,50 12,48 C15,46 15,42 12,39 C10,37 9,40 9,41Z'/%3E%3Cpath d='M41,41 C44,46 42,50 38,48 C35,46 35,42 38,39 C40,37 41,40 41,41Z'/%3E%3Ccircle cx='25' cy='25' r='8' stroke-width='.58'/%3E%3Ccircle cx='25' cy='25' r='4' stroke-width='.52'/%3E%3Ccircle cx='25' cy='25' r='2' stroke-width='.48'/%3E%3Cpath d='M0,0 L25,25 L50,0' stroke-width='.32' stroke-dasharray='2,5'/%3E%3Cpath d='M0,50 L25,25 L50,50' stroke-width='.32' stroke-dasharray='2,5'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 50px 50px;
+}
+
+/* ════ REDUCED MOTION: Disable all animations for a11y ════ */
+@media (prefers-reduced-motion: reduce) {
+  .envelope,
+  body::before,
+  .gold-particle,
+  .rose-petal,
+  .wax-seal svg {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ════ CONTENT VISIBILITY: Skip offscreen layout paint (perf) ════ */
+/* ════ CONTENT VISIBILITY: Skip offscreen layout+paint (performa) ════ */
+section,
+[id$="-section"] {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 500px;
+}
+
+/* ════ MOBILE PERF: Disable grain overlay on small screens ════ */
+@media (max-width: 1024px) {
+  .grain-overlay {
+    display: none !important;
+  }
+}
+
+/* ════ LAYOUT CONTAINMENT: Batasi reflow ke dalam element ════ */
+#envelope-screen {
+  contain: layout style;
+}
+#music-player-section,
+#gallery-viewport {
+  contain: layout;
+}
+
+/* ════ MOBILE: Disable heavy animations on phones ════ */
+@media (max-width: 767px) {
+  body::before {
+    animation: none !important;
+    opacity: 0.5;
+  }
+}
+@media (max-width: 767px) {
+  #rose-crimson {
+    animation: none !important;
+    filter: none !important;
+  }
+  #rose-pink {
+    animation: none !important;
+    filter: none !important;
+  }
+  #rose-champagne {
+    animation: none !important;
+    filter: none !important;
+  }
+  .ambient-sparkles circle {
+    animation: none !important;
+  }
+}
+
+/* ════ MOBILE ENVELOPE: Simplified float + stripped background pattern ════ */
+@media (max-width: 767px) {
+  .envelope {
+    animation: envelopeFloatMobile 4s ease-in-out infinite;
+    box-shadow:
+      0 0 0 2px #c8901e,
+      0 0 0 4px rgba(180, 120, 20, 0.2),
+      0 8px 20px rgba(0, 0, 0, 0.5);
+  }
+  @keyframes envelopeFloatMobile {
+    0,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
+  }
+  body {
+    background-image:
+      radial-gradient(
+        ellipse 90% 70% at 50% 50%,
+        transparent 30%,
+        rgba(5, 1, 2, 0.72) 100%
+      ),
+      radial-gradient(
+        ellipse 55% 45% at 50% 45%,
+        rgba(100, 40, 10, 0.18) 0,
+        transparent 65%
+      ) !important;
+    background-size:
+      100% 100%,
+      100% 100% !important;
+    background-position:
+      center center,
+      center center !important;
+    background-repeat: no-repeat, no-repeat !important;
+  }
+}
+
+/* ════ GPU COMPOSITING HINTS: Hanya element yang benar-benar bergerak ════ */
+.envelope,
+#bouquet-svg,
+.vinyl-disc,
+#hero-stars-canvas {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+/* scroll-reveal JANGAN promoted — terlalu banyak layer = VRAM boros */
+.scroll-reveal {
+  backface-visibility: hidden;
+}
+
+/* ════ MOBILE INTERACTION: Faster transitions + disable hover filters ════ */
+@media (max-width: 767px) {
+  .scroll-reveal {
+    transition:
+      opacity 0.5s ease,
+      transform 0.5s ease;
+  }
+  .wax-seal {
+    transition:
+      transform 0.3s ease,
+      filter 0.3s ease;
+  }
+  .wax-seal:hover {
+    filter: none !important;
+  }
+}
+
+/* ════ MOBILE OPACITY: Slightly dim decorative patterns to save paint ════ */
+@media (max-width: 767px) {
+  .envelope::before {
+    opacity: 0.6;
+  }
+  .envelope-flap::before {
+    opacity: 0.68;
+  }
+  .envelope-pocket::before {
+    opacity: 0.62;
+  }
+}
+
+/* ════ OVERFLOW GUARD: Prevent horizontal scroll on all devices ════ */
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  /* Hint browser untuk decode async agar tidak block main thread */
+  content-visibility: auto;
+}
+/* Foto galeri: decode async, tidak block render */
+.polaroid-card img {
+  decoding: async;
+  loading: lazy;
+}
+
+/* ════ SAFE AREA: iPhone notch / home-bar padding ════ */
+@supports (padding: env(safe-area-inset-bottom)) {
+  body {
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+  #music-nudge-btn {
+    bottom: calc(90px + env(safe-area-inset-bottom));
+  }
+}
+/* ════════════════════════════════════════
+   PERFORMANCE ADDITIONS (appended)
+   content-visibility, will-change tuning,
+   and reduced-motion canvas rules.
+   ════════════════════════════════════════ */
+/* content-visibility dikonsolidasikan di bawah */
+/* ── Reduce expensive will-change to only what's needed ── */
+.vinyl-spinning {
+  will-change: transform;
+}
+.vinyl-paused {
+  will-change: auto;
+}
+/* ── Limit grain overlay rendering cost on all devices ── */
+.grain-overlay {
+  will-change: auto; /* tidak perlu GPU layer karena sudah display:none mobile */
+}
+/* ── Reduce floralShimmer animation cost ── */
+@media (max-width: 1024px) {
+  body::before {
+    animation: none !important;
+    opacity: 0.7;
+  }
+}
+/* ── Pause non-visible canvas animations via visibility ── */
+@media (prefers-reduced-motion: reduce) {
+  canvas {
+    animation: none !important;
+  }
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+/* ════════════════════════════════════════
+   LAMPION SECTION
+   Sky lantern release scene at page bottom.
+   ════════════════════════════════════════ */
+#lampion-section {
+  position: relative;
+  width: 100%;
+  height: 620px;
+  overflow: hidden;
+  margin-top: 0;
+}
+
+#lampion-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: crisp-edges;
+}
+
+/* Fade-in on first view */
+#lampion-section {
+  opacity: 0;
+  animation: lampionFadeIn 1.8s ease 0.3s forwards;
+}
+
+@keyframes lampionFadeIn {
+  to { opacity: 1; }
+}
+/* ═══════════════════════════════════════════════════════════
+   RESPONSIVE ADDITIONS — SEMUA DEVICE (HP & LAPTOP)
+   Penambahan komprehensif untuk mendukung semua ukuran layar.
+   Breakpoints:
+     xs  : ≤ 360px  (HP sangat kecil)
+     sm  : ≤ 480px  (HP standar)
+     md  : ≤ 767px  (HP besar / phablet)
+     lg  : ≥ 1024px (Laptop/Desktop)
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── Root clamp utilities ── */
+:root {
+  --envelope-w: clamp(270px, 88vw, 410px);
+  --envelope-h: clamp(190px, calc(var(--envelope-w) * 0.703), 288px);
+}
+
+/* ════════════════════════════
+   ENVELOPE — Fluid Sizing
+   ════════════════════════════ */
+@media (max-width: 767px) {
+  .envelope-container {
+    /* Pastikan container tidak keluar viewport */
+    max-width: calc(100vw - 40px);
+  }
+  .envelope {
+    width: var(--envelope-w);
+    height: var(--envelope-h);
+  }
+  .envelope-card.reveal {
+    /* Sesuaikan translateY agar tidak keluar layar */
+    transform: translateY(calc(var(--envelope-h) * -0.63)) scale(1.04);
+  }
+}
+
+/* HP sangat kecil (320-360px) */
+@media (max-width: 380px) {
+  .envelope-container {
+    max-width: calc(100vw - 24px);
+  }
+  .wax-seal {
+    width: 100px;
+    height: 170px;
+  }
+  #envelope-title-top {
+    font-size: 0.85rem !important;
+    letter-spacing: 0.1em !important;
+  }
+  #envelope-subtitle-top {
+    font-size: 0.6rem !important;
+    letter-spacing: 0.12em !important;
+  }
+  #envelope-instruction {
+    font-size: 0.6rem !important;
+    letter-spacing: 0.1em !important;
+  }
+}
+
+/* ════════════════════════════
+   LAMPION SECTION — Responsive Height
+   (override inline style via !important)
+   ════════════════════════════ */
+@media (max-width: 767px) {
+  #lampion-section {
+    height: 440px !important;
+  }
+}
+@media (max-width: 480px) {
+  #lampion-section {
+    height: 360px !important;
+  }
+}
+@media (max-width: 360px) {
+  #lampion-section {
+    height: 300px !important;
+  }
+}
+
+/* ════════════════════════════
+   HERO SECTION
+   ════════════════════════════ */
+@media (max-width: 480px) {
+  /* Pastikan konten hero tidak terlalu padat */
+  header .font-playfair {
+    word-break: break-word;
+  }
+  /* Countdown di hero — wrap pada mobile */
+  #hero-countdown-wrap {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+}
+
+/* ════════════════════════════
+   ABOUT / BOUQUET SECTION
+   ════════════════════════════ */
+@media (max-width: 640px) {
+  /* Bouquet canvas — tidak overflow */
+  #about-photo {
+    width: 100% !important;
+    max-width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ════════════════════════════
+   GALLERY / POLAROID
+   ════════════════════════════ */
+@media (max-width: 640px) {
+  /* Galeri scroll lebih nyaman di HP */
+  #gallery-viewport {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .polaroid-card {
+    max-width: min(220px, 75vw);
+  }
+}
+
+/* ════════════════════════════
+   MUSIC PLAYER BAR
+   ════════════════════════════ */
+@media (max-width: 640px) {
+  /* Bar musik fixed di bottom — full width pada HP */
+  #music-player-bar {
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 100% !important;
+    border-radius: 16px 16px 0 0 !important;
+    padding-left: max(16px, env(safe-area-inset-left));
+    padding-right: max(16px, env(safe-area-inset-right));
+    padding-bottom: max(12px, env(safe-area-inset-bottom));
+  }
+  /* Track info — truncate panjang */
+  #now-playing-title,
+  #now-playing-artist {
+    max-width: 45vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  /* Sembunyikan tonearm pada HP kecil (ruang terbatas) */
+  .tonearm {
+    display: none;
+  }
+}
+
+/* ════════════════════════════
+   VINYL RECORD — Scale pada Mobile
+   ════════════════════════════ */
+@media (max-width: 480px) {
+  /* Vinyl disc ukuran lebih kecil */
+  .vinyl-disc {
+    width: clamp(80px, 22vw, 110px) !important;
+    height: clamp(80px, 22vw, 110px) !important;
+  }
+}
+
+/* ════════════════════════════
+   LETTER / SURAT SECTION
+   ════════════════════════════ */
+@media (max-width: 640px) {
+  /* Paper letter padding lebih kecil */
+  #letter-section .p-10,
+  #letter-section .p-12 {
+    padding: 1.5rem !important;
+  }
+  #letter-body {
+    font-size: 0.85rem;
+    line-height: 1.75;
+  }
+}
+
+/* ════════════════════════════
+   VIDEO SECTION
+   ════════════════════════════ */
+@media (max-width: 640px) {
+  /* Iframe YouTube aspect ratio 16:9 */
+  .video-iframe-wrap {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+  }
+  .video-iframe-wrap iframe {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100% !important;
+    height: 100% !important;
+  }
+}
+
+/* ════════════════════════════
+   QUOTE SECTION
+   ════════════════════════════ */
+@media (max-width: 480px) {
+  #quote-text {
+    font-size: clamp(1rem, 4.5vw, 1.5rem) !important;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* ════════════════════════════
+   ADMIN PANEL — Mobile Friendly
+   ════════════════════════════ */
+@media (max-width: 640px) {
+  #admin-panel {
+    padding: 0.75rem !important;
+  }
+  #admin-panel > div {
+    padding: 1rem !important;
+    border-radius: 1rem !important;
+    margin-top: 0.5rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+  /* Tab buttons — scroll horizontal */
+  #admin-panel .flex.border-b {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  #admin-panel .flex.border-b::-webkit-scrollbar {
+    display: none;
+  }
+  .admin-tab-btn {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  /* Grid 1 kolom di mobile */
+  .grid-cols-2 {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ════════════════════════════
+   FIXED BOTTOM ELEMENTS
+   Nudge button + Music bar safe area
+   ════════════════════════════ */
+@supports (padding: env(safe-area-inset-bottom)) {
+  #music-nudge-btn {
+    bottom: calc(90px + env(safe-area-inset-bottom));
+  }
+  #music-player-bar {
+    padding-bottom: max(12px, env(safe-area-inset-bottom));
+  }
+}
+
+/* ════════════════════════════
+   LARGE SCREENS — Max Width Containers
+   Supaya konten tidak terlalu lebar di 4K/widescreen
+   ════════════════════════════ */
+@media (min-width: 1280px) {
+  main > section,
+  main > header {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  /* Envelope screen — tetap full screen */
+  #envelope-screen {
+    max-width: none;
+  }
+}
+
+/* ════════════════════════════
+   TOUCH DEVICE UX
+   ════════════════════════════ */
+@media (hover: none) and (pointer: coarse) {
+  /* Target tap lebih besar di touchscreen */
+  button,
+  [role="button"],
+  label[for],
+  .cursor-pointer {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  /* Hapus hover effects di touchscreen */
+  .wax-seal:hover {
+    transform: translate(-50%, -50%) !important;
+    filter: drop-shadow(0 8px 20px rgba(0,0,0,0.5)) drop-shadow(0 2px 8px rgba(0,0,0,0.3)) !important;
+  }
+}
+
+/* ════════════════════════════
+   OVERFLOW SAFETY
+   ════════════════════════════ */
+* {
+  box-sizing: border-box;
+}
+img, video, canvas, svg {
+  max-width: 100%;
+}
+/* Prevent text dari bikin overflow horizontal */
+p, h1, h2, h3, h4, span, div {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
